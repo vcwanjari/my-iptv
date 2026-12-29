@@ -105,3 +105,9 @@ https://sxcce.dpdns.org/live/1470716.m3u8
 https://sxcce.dpdns.org/live/1410911.m3u8
 #EXTINF:-1 tvg-id="StarSports3Hindi.in@SD" tvg-logo="https://i.imgur.com/dbp2Mig.png" group-title="Sports", 53 - Star Sports 3 Hindi (1080p)
 https://sxcce.dpdns.org/live/1470718.m3u8
+#EXTINF:-1 tvg-id="SonyTen1HD.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png" group-title="Sports", 54 - Sony Ten 1 HD (1080p)
+https://sxcce.dpdns.org/live/33613.m3u8
+#EXTINF:-1 tvg-id="SonyTen1HD.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2/images/LOGO_HD/image.png" group-title="Sports", 55 - Sony Ten 2 HD (1080p)
+https://sxcce.dpdns.org/live/33614.m3u8
+#EXTINF:-1 tvg-id="SonyTen3HD.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_3/images/LOGO_HD/LOGO_HD_image.png" group-title="Sports", 56 - Sony Ten3 HD (1080p)
+https://sxcce.dpdns.org/live/97527.m3u8
