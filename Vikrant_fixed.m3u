@@ -101,3 +101,7 @@ https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8
 https://sxcce.dpdns.org/live/5788.m3u8
 #EXTINF:-1 tvg-id="StarSports3Hindi.in@SD" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8867/1782284658867-h.jpg" group-title="Sports", 51 - Star Sports 3 Hindi (1080p)
 https://sxcce.dpdns.org/live/1470716.m3u8
+#EXTINF:-1 tvg-id="StarSports2Hindi.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sports18_1_HD.png" group-title="Sports", 52 - Star Sports 2 Hindi (1080p)
+https://sxcce.dpdns.org/live/1410911.m3u8
+#EXTINF:-1 tvg-id="StarSports3Hindi.in@SD" tvg-logo="https://i.imgur.com/dbp2Mig.png" group-title="Sports", 53 - Star Sports 3 Hindi (1080p)
+https://sxcce.dpdns.org/live/1470718.m3u8
