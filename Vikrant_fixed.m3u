@@ -167,3 +167,50 @@ https://sxcce.dpdns.org/live/5813.m3u8
 https://sxcce.dpdns.org/live/97535.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-logo="https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540" group-title="Education", 84 - Discovery Science
 https://sxcce.dpdns.org/live/33439.m3u8
+#EXTINF:-1 tvg-id="SonyMarathi.in" tvg-logo="https://dtil.tmsimg.com/assets/s157970_ld_h15_aa.png?lock=720x540" group-title="Entertainment", 76 - Sony Marathi
+https://sxcce.dpdns.org/live/132111.m3u8
+#EXTINF:-1 tvg-id="ZeeTalkies.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022S299.png?lock=720x540" group-title="Movies", 77 - Zee Talkies
+https://sxcce.dpdns.org/live/131993.m3u8
+#EXTINF:-1 tvg-id="ZeeYuva.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022S9FG.png?lock=720x540" group-title="Entertainment", 78 - Zee Yuva
+https://sxcce.dpdns.org/live/97512.m3u8
+#EXTINF:-1 tvg-id="SangeetMarathi.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sangeet_Marathi.png" group-title="Music", 79 - Sangeet Marathi
+https://sxcce.dpdns.org/live/33603.m3u8
+#EXTINF:-1 tvg-id="9XJhakaas.in" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Music", 80 - 9X Jhakaas
+https://sxcce.dpdns.org/live/133512.m3u8
+#EXTINF:-1 tvg-id="SonySAB.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB_HD.png" group-title="Entertainment", 81 - Sony SAB
+https://sxcce.dpdns.org/live/132007.m3u8
+#EXTINF:-1 tvg-id="StarPlus.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Plus.png" group-title="Entertainment", 82 - Star Plus
+https://sxcce.dpdns.org/live/97524.m3u8
+#EXTINF:-1 tvg-id="AndTV.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022RLRS.png?lock=720x540" group-title="Movies", 83 - &TV
+https://sxcce.dpdns.org/live/97521.m3u8
+#EXTINF:-1 tvg-id="Colors.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_HD.png" group-title="Entertainment", 84 - Colors TV
+https://sxcce.dpdns.org/live/33472.m3u8
+#EXTINF:-1 tvg-id="ZeeTV.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_TV_HD.png" group-title="Entertainment", 85 - Zee TV
+https://sxcce.dpdns.org/live/33667.m3u8
+#EXTINF:-1 tvg-id="ColorsInfinity.in" tvg-logo="https://dtil.tmsimg.com/assets/s158150_ld_h15_aa.png?lock=720x540" group-title="Entertainment", 86 - Colors Infinity
+https://sxcce.dpdns.org/live/97538.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nick.png" group-title="Kids", 87 - Nickelodeon
+https://sxcce.dpdns.org/live/132012.m3u8
+#EXTINF:-1 tvg-id="HistoryTV18.in" tvg-logo="https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png?lock=720x540" group-title="Documentary", 88 - History TV18
+https://sxcce.dpdns.org/live/197504.m3u8
+#EXTINF:-1 tvg-id="MTV.in" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/8633/1786020488633-h.jpg" group-title="Entertainment", 89 - MTV
+https://sxcce.dpdns.org/live/132016.m3u8
+#EXTINF:-1 tvg-id="Andpictures.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022J67R.png?lock=720x540" group-title="Movies", 90 - &pictures
+https://sxcce.dpdns.org/live/96672.m3u8
+#EXTINF:-1 tvg-id="StarGold.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="Movies", 91 - Star Gold
+https://sxcce.dpdns.org/live/96662.m3u8
+#EXTINF:-1 tvg-id="StarGoldSelect.in" tvg-logo="https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540" group-title="Movies", 92 - Star Gold Select
+https://sxcce.dpdns.org/live/96661.m3u8
+#EXTINF:-1 tvg-id="StarGold2.in" tvg-logo="https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540" group-title="Movies", 93 - Star Gold 2
+https://sxcce.dpdns.org/live/33617.m3u8
+#EXTINF:-1 tvg-id="SonyPix.in" tvg-logo="https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540" group-title="Movies", 94 - Sony Pix
+https://sxcce.dpdns.org/live/96663.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in" tvg-logo="https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540" group-title="Movies", 95 - Star Movies
+https://sxcce.dpdns.org/live/33618.m3u8
+#EXTINF:-1 tvg-id="StarMoviesSelect.in" tvg-logo="https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540" group-title="Movies", 96 - Star Movies Select
+https://sxcce.dpdns.org/live/100035.m3u8
+#EXTINF:-1 tvg-id="MNPlus.mn" tvg-logo="https://new.skytel.mn/uploads/channel/mn-676145a957d06.jpeg" group-title="Movies", 97 - MN+
+https://sxcce.dpdns.org/live/33547.m3u8
+#EXTINF:-1 tvg-id="MNX.in" tvg-logo="https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540" group-title="Movies", 98 - MNX
+https://sxcce.dpdns.org/live/132017.m3u8
+
