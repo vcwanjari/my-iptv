@@ -149,3 +149,21 @@ https://sxcce.dpdns.org/live/32164.m3u8
 https://sxcce.dpdns.org/live/1470711.m3u8
 #EXTINF:-1 tvg-id="HubSports2.sg" tvg-logo="https://i.imgur.com/NceGpxl.png" group-title="Sports", 75 - Hub Sports 2
 https://sxcce.dpdns.org/live/1470712.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.in" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/5075/1785250005075-h.jpg" group-title="Documentary", 76 - National Geographic Wild
+https://sxcce.dpdns.org/live/132014.m3u8
+#EXTINF:-1 tvg-id="Discovery.il" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Discovery_Channel_-_Logo_2019.svg/960px-Discovery_Channel_-_Logo_2019.svg.png" group-title="General", 77 - Discovery
+https://sxcce.dpdns.org/live/132018.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentary", 78 - Animal Planet
+https://sxcce.dpdns.org/live/33436.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nat_Geo_HD.png" group-title="Infotainment", 79 - National Geographic
+https://sxcce.dpdns.org/live/33440.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.in" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/3329/1786019023329-h.jpg" group-title="Documentary", 80 - National Geographic
+https://sxcce.dpdns.org/live/132290.m3u8
+#EXTINF:-1 tvg-id="SonyBBCEarth.in" tvg-logo="https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540" group-title="Documentary", 81 - Sony BBC Earth
+https://sxcce.dpdns.org/live/5821.m3u8
+#EXTINF:-1 tvg-id="SonyBBCEarth.in" tvg-logo="https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540" group-title="Documentary", 82 - Sony BBC Earth
+https://sxcce.dpdns.org/live/5813.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.in" tvg-logo="https://dtil.tmsimg.com/assets/s159108_ld_h15_aa.png?lock=720x540" group-title="General", 83 - Discovery Turbo
+https://sxcce.dpdns.org/live/97535.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-logo="https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540" group-title="Education", 84 - Discovery Science
+https://sxcce.dpdns.org/live/33439.m3u8
