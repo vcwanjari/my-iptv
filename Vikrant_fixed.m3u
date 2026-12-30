@@ -111,3 +111,25 @@ https://sxcce.dpdns.org/live/33613.m3u8
 https://sxcce.dpdns.org/live/33614.m3u8
 #EXTINF:-1 tvg-id="SonyTen3HD.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_3/images/LOGO_HD/LOGO_HD_image.png" group-title="Sports", 56 - Sony Ten3 HD (1080p)
 https://sxcce.dpdns.org/live/97527.m3u8
+#EXTINF:-1 tvg-id="AstroCricket.my" tvg-logo="https://i.imgur.com/miyMp5p.png" group-title="Sports", 57 - Astro Cricket
+https://sxcce.dpdns.org/live/1279147.m3u8
+#EXTINF:-1 tvg-id="Willow.us" tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png" group-title="Sports", 58 - Willow
+https://sxcce.dpdns.org/live/1481176.m3u8
+#EXTINF:-1 tvg-id="WillowXtra.us" tvg-logo="https://i.imgur.com/1aRWrM9.png" group-title="Sports", 59 - Willow Xtra
+https://sxcce.dpdns.org/live/1481177.m3u8
+#EXTINF:-1 tvg-id="SkySportsCricket.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Sports", 60 - Sky Sports Cricket
+https://sxcce.dpdns.org/live/1084880.m3u8
+#EXTINF:-1 tvg-id="SkySportsCricket.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Sports", 61 - Sky Sports Cricket
+https://sxcce.dpdns.org/live/1481175.m3u8
+#EXTINF:-1 tvg-id="SkySportsCricket.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Sports", 62 - Sky Sports Cricket (1080p)
+https://sxcce.dpdns.org/live/29020.m3u8
+#EXTINF:-1 tvg-id="SuperSportCricket.za" tvg-logo="https://i.imgur.com/0c5Ox0o.png" group-title="Sports", 63 - SuperSport Cricket
+https://sxcce.dpdns.org/live/22600.m3u8
+#EXTINF:-1 tvg-id="ATNCricketPlus.ca" tvg-logo="https://i.imgur.com/C4WBetH.png" group-title="Sports", 64 - ATN Cricket Plus
+https://sxcce.dpdns.org/live/1481178.m3u8
+#EXTINF:-1 tvg-id="StarSportsSelect1.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_Select_1.png" group-title="Sports", 65 - Star Sports Select 1
+https://sxcce.dpdns.org/live/1481185.m3u8
+#EXTINF:-1 tvg-id="StarSportsSelect2.in" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h.jpg" group-title="Sports", 66 - Star Sports Select 2
+https://sxcce.dpdns.org/live/1481186.m3u8
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports", 67 - PTV Sports
+https://sxcce.dpdns.org/live/1481194.m3u8
