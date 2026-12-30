@@ -133,3 +133,19 @@ https://sxcce.dpdns.org/live/1481185.m3u8
 https://sxcce.dpdns.org/live/1481186.m3u8
 #EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports", 67 - PTV Sports
 https://sxcce.dpdns.org/live/1481194.m3u8
+#EXTINF:-1 tvg-id="FoxCricket.au@SD" tvg-logo="https://i.imgur.com/V8hb6tJ.png" group-title="Sports", 68 - Fox Cricket
+https://sxcce.dpdns.org/live/150249.m3u8
+#EXTINF:-1 tvg-id="ASports.pk" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Sports", 69 - A Sports
+https://sxcce.dpdns.org/live/190846.m3u8
+#EXTINF:-1 tvg-id="TNTSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/TNT_Sports_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Sports", 70 - TNT Sports
+https://sxcce.dpdns.org/live/150241.m3u8
+#EXTINF:-1 tvg-id="TNTSports2.br" tvg-logo="https://i.imgur.com/E6pLvOV.png" group-title="Sports", 71 - TNT Sports 2
+https://sxcce.dpdns.org/live/150240.m3u8
+#EXTINF:-1 tvg-id="ESPN.in" tvg-logo="https://i.imgur.com/ZY71cCY.png" group-title="Sports", 72 - ESPN
+https://sxcce.dpdns.org/live/32114.m3u8
+#EXTINF:-1 tvg-id="ESPN2.us" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports", 73 - ESPN 2
+https://sxcce.dpdns.org/live/32164.m3u8
+#EXTINF:-1 tvg-id="HubSports1.sg" tvg-logo="https://i.imgur.com/bhxPddO.png" group-title="Sports", 74 - Hub Sports 1
+https://sxcce.dpdns.org/live/1470711.m3u8
+#EXTINF:-1 tvg-id="HubSports2.sg" tvg-logo="https://i.imgur.com/NceGpxl.png" group-title="Sports", 75 - Hub Sports 2
+https://sxcce.dpdns.org/live/1470712.m3u8
