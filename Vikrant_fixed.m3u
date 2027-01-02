@@ -1,18 +1,18 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TV9Marathi.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_MARATHI/images/LOGO_HD/image.png" group-title="Marathi News", 1 - TV9 Marathi (1080p)
 https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8
-#EXTINF:-1 tvg-id="News18Marathi.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_LOKMAT/images/LOGO_HD/image.png" group-title="Marathi News", 2 - News18 Marathi (1080p)
-https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="NDTVMarathi.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MARATHI/images/LOGO_HD/image.png" group-title="Marathi News", 3 - NDTV Marathi (1080p)
-https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8
-#EXTINF:-1 tvg-id="TopNewsMarathi.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/topnewsmarathi.png" group-title="Marathi News", 4 - Top News Marathi (1080p)
-https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
-#EXTINF:-1 tvg-id="NewsMarathi24x7.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/cb84d7f7e19bcbfb9b6d664e7fb2adee.png" group-title="Marathi News", 5 - News Marathi 24x7 (1080p)
-https://stream.ottlive.co.in/newsmarathi/index.m3u8
-#EXTINF:-1 tvg-id="Zee24Taas.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230LKE.png?lock=720x540" group-title="Marathi News", 6 - Zee 24 Taas (720p)
+#EXTINF:-1 tvg-id="Zee24Taas.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230LKE.png?lock=720x540" group-title="Marathi News", 2 - Zee 24 Taas (720p)
 https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8
-#EXTINF:-1 tvg-id="ABPMajha.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s142521_ld_h15_aa.png?lock=720x540" group-title="Marathi News", 7 - ABP Majha (576p)
+#EXTINF:-1 tvg-id="News18Marathi.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_LOKMAT/images/LOGO_HD/image.png" group-title="Marathi News", 3 - News18 Marathi (1080p)
+https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="NDTVMarathi.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MARATHI/images/LOGO_HD/image.png" group-title="Marathi News", 4 - NDTV Marathi (1080p)
+https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8
+#EXTINF:-1 tvg-id="ABPMajha.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s142521_ld_h15_aa.png?lock=720x540" group-title="Marathi News", 5 - ABP Majha (576p)
 https://cdn.pishow.tv/ott/live/471/master.m3u8
+#EXTINF:-1 tvg-id="TopNewsMarathi.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/topnewsmarathi.png" group-title="Marathi News", 6 - Top News Marathi (1080p)
+https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
+#EXTINF:-1 tvg-id="NewsMarathi24x7.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/cb84d7f7e19bcbfb9b6d664e7fb2adee.png" group-title="Marathi News", 7 - News Marathi 24x7 (1080p)
+https://stream.ottlive.co.in/newsmarathi/index.m3u8
 #EXTINF:-1 tvg-id="JaiMaharashtra.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jai_Maharashtra.png" group-title="Marathi News", 8 - Jai Maharashtra (576p)
 https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8
 #EXTINF:-1 tvg-id="LokshahiNews.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_LOKSHAHI/images/LOGO_HD/image.png" group-title="Marathi News", 9 - Lokshahi News (576p)
@@ -23,36 +23,36 @@ https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8
 https://fta.ektv.in/live/650/master.m3u8
 #EXTINF:-1 tvg-id="ZeeMarathi.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_MARATHI/images/LOGO_HD/LOGO_HD_image.png" group-title="Marathi Entertainment & Music", 12 - Zee Marathi HD (720p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8
-#EXTINF:-1 tvg-id="StarPravah.in@HD" tvg-logo="https://i.imgur.com/ZT0u7AK.png" group-title="Marathi Entertainment & Music", 13 - Star Pravah HD (720p)
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-id="SonyMarathi.in" tvg-logo="https://dtil.tmsimg.com/assets/s157970_ld_h15_aa.png?lock=720x540" group-title="Marathi Entertainment & Music", 13 - Sony Marathi
+https://sxcce.dpdns.org/live/132111.m3u8
 #EXTINF:-1 tvg-id="ColorsMarathi.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_MARATHI/images/LOGO_HD/image.png" group-title="Marathi Entertainment & Music", 14 - Colors Marathi HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SonyMarathi.in" tvg-logo="https://dtil.tmsimg.com/assets/s157970_ld_h15_aa.png?lock=720x540" group-title="Marathi Entertainment & Music", 15 - Sony Marathi
-https://sxcce.dpdns.org/live/132111.m3u8
-#EXTINF:-1 tvg-id="ZeeYuva.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022S9FG.png?lock=720x540" group-title="Marathi Entertainment & Music", 16 - Zee Yuva
-https://sxcce.dpdns.org/live/97512.m3u8
+#EXTINF:-1 tvg-id="StarPravah.in@HD" tvg-logo="https://i.imgur.com/ZT0u7AK.png" group-title="Marathi Entertainment & Music", 15 - Star Pravah HD (720p)
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-id="SunMarathi.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002Z0769.png?lock=720x540" group-title="Marathi Entertainment & Music", 16 - Sun Marathi
+https://sxcce.dpdns.org/jpf/m/Sun_Marathi_MOB.m3u8
 #EXTINF:-1 tvg-id="ZeeTalkies.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022S299.png?lock=720x540" group-title="Marathi Entertainment & Music", 17 - Zee Talkies
 https://sxcce.dpdns.org/live/131993.m3u8
 #EXTINF:-1 tvg-id="FaktMarathi.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143038_ld_h15_aa.png?lock=720x540" group-title="Marathi Entertainment & Music", 18 - Fakt Marathi (576p)
 https://fta.ektv.in/live/188/master.m3u8
-#EXTINF:-1 tvg-id="ShemarooMarathiBana.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_MARATHIBANA/images/LOGO_HD/image.png" group-title="Marathi Entertainment & Music", 19 - Shemaroo Marathi Bana (720p)
+#EXTINF:-1 tvg-id="ZeeYuva.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022S9FG.png?lock=720x540" group-title="Marathi Entertainment & Music", 19 - Zee Yuva
+https://sxcce.dpdns.org/live/97512.m3u8
+#EXTINF:-1 tvg-id="ShemarooMarathiBana.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_MARATHIBANA/images/LOGO_HD/image.png" group-title="Marathi Entertainment & Music", 20 - Shemaroo Marathi Bana (720p)
 https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SangeetMarathi.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANGEET_MARATHI/images/LOGO_HD/image.png" group-title="Marathi Entertainment & Music", 20 - Sangeet Marathi (720p)
+#EXTINF:-1 tvg-id="SangeetMarathi.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANGEET_MARATHI/images/LOGO_HD/image.png" group-title="Marathi Entertainment & Music", 21 - Sangeet Marathi (720p)
 https://cdn.pishow.tv/ott/live/1229/master.m3u8
-#EXTINF:-1 tvg-id="SangeetMarathi.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sangeet_Marathi.png" group-title="Marathi Entertainment & Music", 21 - Sangeet Marathi
+#EXTINF:-1 tvg-id="SangeetMarathi.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sangeet_Marathi.png" group-title="Marathi Entertainment & Music", 22 - Sangeet Marathi
 https://sxcce.dpdns.org/live/33603.m3u8
-#EXTINF:-1 tvg-id="9XJhakaas.in" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi Entertainment & Music", 22 - 9X Jhakaas
+#EXTINF:-1 tvg-id="9XJhakaas.in" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi Entertainment & Music", 23 - 9X Jhakaas
 https://sxcce.dpdns.org/live/133512.m3u8
-#EXTINF:-1 tvg-id="SunMarathi.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002Z0769.png?lock=720x540" group-title="Marathi Entertainment & Music", 23 - Sun Marathi
-https://sxcce.dpdns.org/jpf/m/Sun_Marathi_MOB.m3u8
-#EXTINF:-1 tvg-id="StarPlus.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Plus.png" group-title="Hindi Entertainment", 24 - Star Plus
-https://sxcce.dpdns.org/live/97524.m3u8
-#EXTINF:-1 tvg-id="ZeeTV.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_TV_HD.png" group-title="Hindi Entertainment", 25 - Zee TV
-https://sxcce.dpdns.org/live/33667.m3u8
-#EXTINF:-1 tvg-id="SonyEntertainmentTelevision.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540" group-title="Hindi Entertainment", 26 - Sony Entertainment Television HD (1080p)
+#EXTINF:-1 tvg-id="SonyEntertainmentTelevision.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540" group-title="Hindi Entertainment", 24 - Sony Entertainment Television HD (1080p)
 http://38.96.178.205/SONYHD/index.m3u8
-#EXTINF:-1 tvg-id="SonySAB.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB_HD.png" group-title="Hindi Entertainment", 27 - Sony SAB
+#EXTINF:-1 tvg-id="SonySAB.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB_HD.png" group-title="Hindi Entertainment", 25 - Sony SAB
 https://sxcce.dpdns.org/live/132007.m3u8
+#EXTINF:-1 tvg-id="StarPlus.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Plus.png" group-title="Hindi Entertainment", 26 - Star Plus
+https://sxcce.dpdns.org/live/97524.m3u8
+#EXTINF:-1 tvg-id="ZeeTV.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_TV_HD.png" group-title="Hindi Entertainment", 27 - Zee TV
+https://sxcce.dpdns.org/live/33667.m3u8
 #EXTINF:-1 tvg-id="Colors.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_HD.png" group-title="Hindi Entertainment", 28 - Colors TV
 https://sxcce.dpdns.org/live/33472.m3u8
 #EXTINF:-1 tvg-id="Colors.in@SD" tvg-logo="https://i.imgur.com/M8uCJ0D.png" group-title="Hindi Entertainment", 29 - Colors (576p)
@@ -65,539 +65,539 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyAath.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png" group-title="Hindi Entertainment", 33 - Sony Aath (1080p)
 http://27.124.71.27/Sony_Aath/index.m3u8
-#EXTINF:-1 tvg-id="MTV.in" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/8633/1786020488633-h.jpg" group-title="Hindi Entertainment", 34 - MTV
-https://sxcce.dpdns.org/live/132016.m3u8
-#EXTINF:-1 tvg-id="EpicTV.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032DV5H.png?lock=720x540" group-title="Hindi Entertainment", 35 - Epic TV
-https://sxcce.dpdns.org/live/33498.m3u8
-#EXTINF:-1 tvg-id="ColorsInfinity.in" tvg-logo="https://dtil.tmsimg.com/assets/s158150_ld_h15_aa.png?lock=720x540" group-title="Hindi Entertainment", 36 - Colors Infinity
+#EXTINF:-1 tvg-id="ColorsInfinity.in" tvg-logo="https://dtil.tmsimg.com/assets/s158150_ld_h15_aa.png?lock=720x540" group-title="Hindi Entertainment", 34 - Colors Infinity
 https://sxcce.dpdns.org/live/97538.m3u8
-#EXTINF:-1 tvg-id="ScreamboxTV.us" tvg-logo="https://i.imgur.com/MghRT59.png" group-title="Hindi Entertainment", 37 - Screambox TV
-https://wurlcineverse.global.transmit.live/hls/678864b20b2848c81efe74be/v1/cinedigm_entertainment_corp_screamboxtv_1/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="MGMPlusHits.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/MGM%2B_Hits_2023.svg/960px-MGM%2B_Hits_2023.svg.png" group-title="English Movies", 38 - MGM+ Hits
-https://sxcce.dpdns.org/live/5330.m3u8
-#EXTINF:-1 tvg-id="AMC.bo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="English Movies", 39 - AMC
-https://sxcce.dpdns.org/live/6679.m3u8
-#EXTINF:-1 tvg-id="AMCPlus.us" tvg-logo="https://i.imgur.com/abtANyj.png" group-title="English Movies", 40 - AMC+
-https://sxcce.dpdns.org/live/31945.m3u8
-#EXTINF:-1 tvg-id="GREATaction.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3708.png" group-title="English Movies", 41 - GREAT! action
-https://sxcce.dpdns.org/live/1345642.m3u8
-#EXTINF:-1 tvg-id="SonyMovies.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="English Movies", 42 - Sony Movies
-https://sxcce.dpdns.org/live/164892.m3u8
-#EXTINF:-1 tvg-id="SonyMovies.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="English Movies", 43 - Sony Movies
-https://sxcce.dpdns.org/live/32195.m3u8
-#EXTINF:-1 tvg-id="CTVSciFiChannel.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/CTV_Sci-Fi_Channel_2019.svg/960px-CTV_Sci-Fi_Channel_2019.svg.png" group-title="English Movies", 44 - CTV Sci-Fi Channel
-https://sxcce.dpdns.org/live/31694.m3u8
-#EXTINF:-1 tvg-id="CoziTV.us" tvg-logo="https://i.imgur.com/dv6GQY7.png" group-title="English Movies", 45 - Cozi TV
-https://sxcce.dpdns.org/live/32211.m3u8
-#EXTINF:-1 tvg-id="HBOFamily.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="English Movies", 46 - HBO Family
-https://sxcce.dpdns.org/live/31953.m3u8
-#EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi & English Movies", 47 - Zee Cinema HD (1080p)
-https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
-#EXTINF:-1 tvg-id="Andpictures.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022J67R.png?lock=720x540" group-title="Hindi & English Movies", 48 - &pictures
-https://sxcce.dpdns.org/live/96672.m3u8
-#EXTINF:-1 tvg-id="SonyMax.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 49 - Sony Max (720p)
-https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
-#EXTINF:-1 tvg-id="StarGold.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="Hindi & English Movies", 50 - Star Gold
-https://sxcce.dpdns.org/live/96662.m3u8
-#EXTINF:-1 tvg-id="StarGoldSelect.in" tvg-logo="https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 51 - Star Gold Select
-https://sxcce.dpdns.org/live/96661.m3u8
-#EXTINF:-1 tvg-id="StarGold2.in" tvg-logo="https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 52 - Star Gold 2
-https://sxcce.dpdns.org/live/33617.m3u8
-#EXTINF:-1 tvg-id="StarMovies.in" tvg-logo="https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 53 - Star Movies
-https://sxcce.dpdns.org/live/33618.m3u8
-#EXTINF:-1 tvg-id="StarMoviesSelect.in" tvg-logo="https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 54 - Star Movies Select
-https://sxcce.dpdns.org/live/100035.m3u8
-#EXTINF:-1 tvg-id="SonyPix.in" tvg-logo="https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 55 - Sony Pix
-https://sxcce.dpdns.org/live/96663.m3u8
-#EXTINF:-1 tvg-id="MNPlus.mn" tvg-logo="https://new.skytel.mn/uploads/channel/mn-676145a957d06.jpeg" group-title="Hindi & English Movies", 56 - MN+
-https://sxcce.dpdns.org/live/33547.m3u8
-#EXTINF:-1 tvg-id="MNX.in" tvg-logo="https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 57 - MNX
-https://sxcce.dpdns.org/live/132017.m3u8
-#EXTINF:-1 tvg-id="AmericanHorrors.us" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" group-title="Hindi & English Movies", 58 - American Horrors
-https://sxcce.dpdns.org/live/1266.m3u8
-#EXTINF:-1 tvg-id="HBOHits.us" tvg-logo="https://static.hbo.com/2025-09/HBO_Hits_Plex_Logo_bw.svg" group-title="Hindi Movies", 59 - HBO Hits
-https://sxcce.dpdns.org/live/32208.m3u8
-#EXTINF:-1 tvg-id="HBO.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Hindi Movies", 60 - HBO
-https://sxcce.dpdns.org/live/91196.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Logo.jpg" group-title="Hindi Movies", 61 - Hbo max
-https://sxcce.dpdns.org/live/1156248.m3u8
-#EXTINF:-1 tvg-id="CinemaxAction.us" tvg-logo="https://i.ibb.co/6JL79rbZ/IMG-2472.png" group-title="Hindi Movies", 62 - Cinemax Action
-https://sxcce.dpdns.org/live/31176.m3u8
-#EXTINF:-1 tvg-id="Cinemax.br" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Hindi Movies", 63 - Cinemax
-https://sxcce.dpdns.org/live/32198.m3u8
-#EXTINF:-1 tvg-id="MoreMax.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/MoreMax_Logo.svg/960px-MoreMax_Logo.svg.png" group-title="Hindi Movies", 64 - MoreMax
-https://sxcce.dpdns.org/live/2215.m3u8
-#EXTINF:-1 tvg-id="OuterMax.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/OuterMax_Logo.svg/960px-OuterMax_Logo.svg.png" group-title="Hindi Movies", 65 - OuterMax
-https://sxcce.dpdns.org/live/2215.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Starz_2022.svg/960px-Starz_2022.svg.png" group-title="Hindi Movies", 66 - Starz
-https://sxcce.dpdns.org/live/31174.m3u8
-#EXTINF:-1 tvg-id="StarzEncore.us" tvg-logo="https://i.imgur.com/5ieoKO1.png" group-title="Hindi Movies", 67 - Starz Encore
-https://sxcce.dpdns.org/live/32189.m3u8
-#EXTINF:-1 tvg-id="Starz1.ca" tvg-logo="https://i.imgur.com/Crc1DgP.png" group-title="Hindi Movies", 68 - Starz 1
-https://sxcce.dpdns.org/live/164133.m3u8
-#EXTINF:-1 tvg-id="StarzEncoreAction.us" tvg-logo="https://i.imgur.com/wIf4X0i.png" group-title="Hindi Movies", 69 - Starz Encore Action
-https://sxcce.dpdns.org/live/32188.m3u8
-#EXTINF:-1 tvg-id="ParamountPluswithShowtime.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png" group-title="Hindi Movies", 70 - Paramount+ with Showtime
-https://sxcce.dpdns.org/live/1401992.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaPremiere.uk" tvg-logo="https://i.imgur.com/Di39qLn.png" group-title="Hindi Movies", 71 - Sky Cinema Premiere
-https://sxcce.dpdns.org/live/29053.m3u8
-#EXTINF:-1 tvg-id="FilmRiseAction.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1965c90b-04e6-4124-bfc0-7a6226a8f0ab/FilmRise_Action_1500x1000_Light_Logo.png" group-title="Hindi Movies", 72 - FilmRise Action
-https://sxcce.dpdns.org/live/18742.m3u8
-#EXTINF:-1 tvg-id="FilmRiseTrueCrime.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/df6011f2-06eb-40c0-a217-8bfd437b7f03/FilmRise_TrueCrime_1500x1000_Light_Logo.png" group-title="Hindi Movies", 73 - FilmRise True Crime
-https://sxcce.dpdns.org/live/18696.m3u8
-#EXTINF:-1 tvg-id="ScaresbyShudder.us" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg" group-title="Horror movies", 74 - Scares by Shudder
-https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="DarkMatterTV.us" tvg-logo="https://i.imgur.com/9K8T3ND.png" group-title="Horror movies", 75 - Dark Matter TV
-https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8
-#EXTINF:-1 tvg-id="GravitasMovies.us" tvg-logo="https://i.imgur.com/H2hD4vT.png" group-title="Horror movies", 76 - Gravitas Movies
-https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
-#EXTINF:-1 tvg-id="MidnightPulp.us" tvg-logo="https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png" group-title="Horror movies", 77 - Midnight Pulp
-https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="MovieMusicbyStingray.ca" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="Music", 78 - Movie Music by Stingray
-https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayAlternative.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music", 79 - Stingray Alternative
-https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayEasyListening.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music", 80 - Stingray Easy Listening
-https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayGreatestHolidayHits.us" tvg-logo="https://i.imgur.com/Hz2d6og.png" group-title="Music", 81 - Stingray Greatest Holiday Hits
-https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8
-#EXTINF:-1 tvg-id="StingrayHitList.ca" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Music", 82 - Stingray Hit List
-https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8
-#EXTINF:-1 tvg-id="StingrayHolidayHits.ca" tvg-logo="https://i.imgur.com/4xVVKH8.png" group-title="Music", 83 - Stingray Holiday Hits
-https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayHotCountry.ca" tvg-logo="https://i.imgur.com/PZhxyIT.png" group-title="Music", 84 - Stingray Hot Country
-https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayiConcerts.ca" tvg-logo="https://i.imgur.com/GKc7RFz.png" group-title="Music", 85 - Stingray iConcerts
-https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
-#EXTINF:-1 tvg-id="StingrayPopAdult.ca" tvg-logo="https://i.imgur.com/H2ugC9L.png" group-title="Music", 86 - Stingray Pop Adult
-https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayTheSpa.ca" tvg-logo="https://i.imgur.com/ywAN923.png" group-title="Music", 87 - Stingray The Spa
-https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayStargaze.ca" tvg-logo="https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png" group-title="Music", 88 - Stingray Stargaze
-https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="StingraySoulStorm.ca" tvg-logo="https://i.imgur.com/dU1KC3f.png" group-title="Music", 89 - Stingray Soul Storm
-https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayTodaysKPop.ca" tvg-logo="https://i.imgur.com/mMbntB5.png" group-title="Music", 90 - Stingray Today's K-Pop
-https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="BOXTV.bg" tvg-logo="https://i.imgur.com/swFzesA.png" group-title="Music", 91 - BOX TV
-http://213.91.179.28:8000/play/a0an
-#EXTINF:-1 tvg-id="DanceTVDeepHouseDistrict.ee" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dhd-logo-GjMR8ITxgPd9PDBLDf0I87dajJTZnb.png" group-title="Music", 92 - DanceTV Deep House District
-https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
-#EXTINF:-1 tvg-id="DanceTVHouseFloor.ee" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png" group-title="Music", 93 - DanceTV House Floor
-https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 94 - Discovery Channel (India) HD (1080p)
-http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
-#EXTINF:-1 tvg-id="Discovery.il" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Discovery_Channel_-Logo_2019.svg/960px-Discovery_Channel-Logo_2019.svg.png" group-title="Hindi Infotainment", 95 - Discovery
-https://sxcce.dpdns.org/live/132018.m3u8
-#EXTINF:-1 tvg-id="AnimalPlanet.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Hindi Infotainment", 96 - Animal Planet
-https://sxcce.dpdns.org/live/33436.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nat_Geo_HD.png" group-title="Hindi Infotainment", 97 - National Geographic
-https://sxcce.dpdns.org/live/33440.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.in" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/3329/1786019023329-h.jpg" group-title="Hindi Infotainment", 98 - National Geographic
-https://sxcce.dpdns.org/live/132290.m3u8
-#EXTINF:-1 tvg-id="NationalGeographicWild.in" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/5075/1785250005075-h.jpg" group-title="Hindi Infotainment", 99 - National Geographic Wild
-https://sxcce.dpdns.org/live/132014.m3u8
-#EXTINF:-1 tvg-id="SonyBBCEarth.in" tvg-logo="https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 100 - Sony BBC Earth
-https://sxcce.dpdns.org/live/5821.m3u8
-#EXTINF:-1 tvg-id="SonyBBCEarth.in" tvg-logo="https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 101 - Sony BBC Earth
-https://sxcce.dpdns.org/live/5813.m3u8
-#EXTINF:-1 tvg-id="HistoryTV18.in" tvg-logo="https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 102 - History TV18
-https://sxcce.dpdns.org/live/197504.m3u8
-#EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-logo="https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 103 - Discovery Science
-https://sxcce.dpdns.org/live/33439.m3u8
-#EXTINF:-1 tvg-id="DiscoveryTurbo.in" tvg-logo="https://dtil.tmsimg.com/assets/s159108_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 104 - Discovery Turbo
-https://sxcce.dpdns.org/live/97535.m3u8
-#EXTINF:-1 tvg-id="DiscoveryKids.in" tvg-logo="https://dtil.tmsimg.com/assets/s159011_ld_h15_aa.png?lock=720x540" group-title="Kids", 105 - Discovery Kids
-https://sxcce.dpdns.org/live/33489.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nick.png" group-title="Kids", 106 - Nickelodeon
-https://sxcce.dpdns.org/live/132012.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Cartoon_Network.png" group-title="Kids", 107 - Cartoon Network
-https://sxcce.dpdns.org/live/3219.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkHDPlus.in" tvg-logo="https://i.imgur.com/pH6ao2T.png" group-title="Kids", 108 - Cartoon Network HD+ (HD)
-https://sxcce.dpdns.org/live/18364.m3u8
-#EXTINF:-1 tvg-id="Pogo.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pogo.png" group-title="Kids", 109 - Pogo
-https://sxcce.dpdns.org/live/132010.m3u8
-#EXTINF:-1 tvg-id="SonyYay.in" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" group-title="Kids", 110 - Sony Yay!
-https://sxcce.dpdns.org/live/5812.m3u8
-#EXTINF:-1 tvg-id="HungamaTV.in" tvg-logo="https://dtil.tmsimg.com/assets/s143150_ld_h15_aa.png?lock=720x540" group-title="Kids", 111 - Hungama TV
-https://sxcce.dpdns.org/live/1455352.m3u8
-#EXTINF:-1 group-title="Kids", 112 - Starz encore kids
-https://sxcce.dpdns.org/live/32186.m3u8
-#EXTINF:-1 tvg-id="BabyTV.uk" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Kids", 113 - BabyTV
-https://sxcce.dpdns.org/live/31949.m3u8
-#EXTINF:-1 tvg-id="CBBC.uk" tvg-logo="https://i.imgur.com/tk8G4CU.png" group-title="Kids", 114 - CBBC
-https://sxcce.dpdns.org/live/2283.m3u8
-#EXTINF:-1 tvg-id="Cartoonito.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Kids", 115 - Cartoonito
-https://sxcce.dpdns.org/live/34318.m3u8
-#EXTINF:-1 tvg-id="FunBox.cl" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfA8c7azvObSS8VcFnd-xuHh3mcXezXPqgz5R0BFtxuZhYQ8Kovg5DMsY&s=10" group-title="Kids", 116 - FunBox
-https://webtvstream.bhtelecom.ba/funbox.m3u8
-#EXTINF:-1 tvg-id="TLC.in" tvg-logo="https://dtil.tmsimg.com/assets/s123500_ld_h15_aa.png?lock=720x540" group-title="Lifestyle", 117 - TLC
-http://45.251.32.131:8096/TLC_HD/index.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in" tvg-logo="https://i.imgur.com/HUWEnc5.png" group-title="Lifestyle", 118 - Travelxp (4K)
-https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in" tvg-logo="https://i.imgur.com/HUWEnc5.png" group-title="Lifestyle", 119 - Travelxp (1080p)
-https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="INTRAVEL.nl" tvg-logo="https://cdn.uc.assets.prezly.com/394f887e-bb39-4228-b126-93914e375b13/-/preview/2000x2000/-/resize/1600/INTRAVEL_PortraitColor.png" group-title="Lifestyle", 120 - INTRAVEL
-https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Foodxp.uk" tvg-logo="https://i.imgur.com/zOWog5j.png" group-title="Lifestyle", 121 - Foodxp
-https://techtraveleat.in/stream.m3u8?id=foodxp
-#EXTINF:-1 tvg-id="Foody.il" tvg-logo="https://images.open-epg.com/18748363.png" group-title="Lifestyle", 122 - Foody
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Tastemade.us" tvg-logo="https://i.imgur.com/xP7Ehn8.png" group-title="Lifestyle", 123 - Tastemade
-https://sxcce.dpdns.org/live/31899.m3u8
-#EXTINF:-1 tvg-id="TastemadeBrasil.us" tvg-logo="https://i.imgur.com/FPy4zF4.png" group-title="Lifestyle", 124 - Tastemade home
-https://sxcce.dpdns.org/live/18768.m3u8
-#EXTINF:-1 tvg-id="HGTV.au" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Lifestyle", 125 - HGTV
-https://sxcce.dpdns.org/live/5290.m3u8
-#EXTINF:-1 tvg-id="FYI.us" tvg-logo="https://i.ibb.co/zWBsG1kx/IMG-2211.png" group-title="Lifestyle", 126 - FYI
-https://sxcce.dpdns.org/live/31892.m3u8
-#EXTINF:-1 tvg-id="Fashion.ua" tvg-logo="https://ukrtvr.org/images/%D1%82%D0%B5%D0%BB%D0%B5%D0%B2%D0%B5%D0%B6%D1%96/%D1%81%D1%82%D0%B0%D1%80%D1%96_%D0%BB%D0%BE%D0%B3%D0%BE/FASHION%20TV%20UKRAINE/FASHION%20TV%20UKRAINE.png" group-title="Lifestyle", 127 - Fashion
-https://sxcce.dpdns.org/live/160310.m3u8
-#EXTINF:-1 tvg-id="GlobalFashionChannel.us" tvg-logo="https://i.imgur.com/s4eGYEP.jpg" group-title="Lifestyle", 128 - Global Fashion Channel
-https://sxcce.dpdns.org/live/160310.m3u8
-#EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr" tvg-logo="https://i.imgur.com/GFTAN5Q.png" group-title="Lifestyle", 129 - FashionTV Paris L'Original
-https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
-#EXTINF:-1 tvg-id="FashionBox.nl" tvg-logo="https://i.imgur.com/Taqj4yi.png" group-title="Lifestyle", 130 - FashionBox
-https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="GustoTV.ca" tvg-logo="https://i.imgur.com/swUX3hQ.png" group-title="Lifestyle", 131 - Gusto TV
-https://sxcce.dpdns.org/live/45300.m3u8
-#EXTINF:-1 tvg-id="CookingChannel.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cooking_Channel.svg/960px-Cooking_Channel.svg.png" group-title="Lifestyle", 132 - Cooking Channel
-https://sxcce.dpdns.org/live/31898.m3u8
-#EXTINF:-1 tvg-id="FoodFood.in" tvg-logo="https://i.imgur.com/J930pA1.png" group-title="Lifestyle", 133 - Food Food
-https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8
-#EXTINF:-1 tvg-id="DensFoodChannel.id" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg" group-title="Lifestyle", 134 - Dens Food Channel
-https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/Food_Network_logo.svg" group-title="Lifestyle", 135 - Food Network
-http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="UTV.cl" tvg-logo="https://i.imgur.com/ZJNSpfZ.png" group-title="Lifestyle", 136 - UTV
-https://sxcce.dpdns.org/live/132004.m3u8
-#EXTINF:-1 tvg-id="Home4K.ru" tvg-logo="https://i.imgur.com/3UXk7JR.png" group-title="Lifestyle", 137 - Home 4K (4K)
-http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ScreenDreams.us" tvg-logo="https://i.imgur.com/AHIo9oz.png" group-title="Lifestyle", 138 - Screen Dreams
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240
-#EXTINF:-1 tvg-id="MyZenTV.fr" tvg-logo="https://i.imgur.com/fIi8o0C.png" group-title="Lifestyle", 139 - MyZen TV
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="PalmBeachesTV.us" tvg-logo="https://i.imgur.com/kBol4Pf.png" group-title="Lifestyle", 140 - Palm Beaches TV
-https://live.feed.thepalmbeaches.tv/index.m3u8
-#EXTINF:-1 tvg-id="InvestigationDiscovery.in" tvg-logo="https://dtil.tmsimg.com/assets/s157811_ld_h15_aa.png?lock=720x540" group-title="Documentary", 141 - Investigation Discovery
-https://sxcce.dpdns.org/live/33515.m3u8
-#EXTINF:-1 tvg-id="SkyNature.it" tvg-logo="https://i.imgur.com/NWKIfXy.png" group-title="Documentary", 142 - Sky Nature
-https://sxcce.dpdns.org/live/22283.m3u8
-#EXTINF:-1 tvg-id="ViasatNature.bg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" group-title="Documentary", 143 - Viasat Nature
-https://sxcce.dpdns.org/live/2752.m3u8
-#EXTINF:-1 tvg-id="DocuBox.nl" tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="Documentary", 144 - DocuBox
-https://sxcce.dpdns.org/live/6644.m3u8
-#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="Documentary", 145 - CGTN Documentary
-https://sxcce.dpdns.org/live/1174760.m3u8
-#EXTINF:-1 tvg-id="CuriosityNOW.de" tvg-logo="https://i.imgur.com/gJ9eMaG.png" group-title="Documentary", 146 - Curiosity NOW
-https://sxcce.dpdns.org/live/1338204.m3u8
-#EXTINF:-1 tvg-id="AmericanHeroesChannel.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" group-title="Documentary", 147 - American Heroes Channel
-https://sxcce.dpdns.org/live/2204.m3u8
-#EXTINF:-1 tvg-id="DocumentaryChannel.ca" tvg-logo="https://i.imgur.com/4YyMaxh.png" group-title="Documentary", 148 - Documentary Channel
-https://sxcce.dpdns.org/live/1338200.m3u8
-#EXTINF:-1 tvg-id="ForensicFiles.us" tvg-logo="https://i.imgur.com/V5vvuLK.png" group-title="English Documentary & Animal", 149 - Forensic Files
-https://sxcce.dpdns.org/live/18638.m3u8
-#EXTINF:-1 tvg-id="OxygenTrueCrime.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oxygen_TV_%282017_Logo%29.svg/960px-Oxygen_TV_%282017_Logo%29.svg.png" group-title="English Documentary & Animal", 150 - Oxygen True Crime
-https://sxcce.dpdns.org/live/935294.m3u8
-#EXTINF:-1 tvg-id="DangerTV.us" tvg-logo="https://i.imgur.com/4aTk45R.png" group-title="English Documentary & Animal", 151 - Danger TV
-https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="ChinaTravel.cn" tvg-logo="https://i.imgur.com/vSgY3CD.png" group-title="English Documentary & Animal", 152 - China Travel
-https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 tvg-id="M3UWorld4K.bd" tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="English Documentary & Animal", 153 - M3U World 4K (4K)
-https://m3uworld4k.paid4k.workers.dev/index.m3u8
-#EXTINF:-1 tvg-id="NatureTime.ca" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="English Documentary & Animal", 154 - NatureTime
-https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCEarth.uk@US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="English Documentary & Wildlife", 155 - BBC Earth US (1080p)
-https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="LoveNature.ca@4K" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="English Documentary & Wildlife", 156 - Love Nature 4K (2160p) [Geo-blocked]
-https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
-#EXTINF:-1 tvg-id="NatureTime.ca@UK" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="English Documentary & Wildlife", 157 - NatureTime UK (1080p)
-https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="DiscoveryScience.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="English Documentary & Wildlife", 158 - Discovery Science (1080p)
-http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
-#EXTINF:-1 tvg-id="INWILD.nl@SD" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" group-title="English Documentary & Wildlife", 159 - INWILD (1080p)
-https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="HorizonsWild.us@SD" tvg-logo="https://neotch.com/wp-content/uploads/2019/11/story1-e1756948119273-720x720.png" group-title="English Documentary & Wildlife", 160 - Horizons Wild (1080p)
-http://190.60.41.52:25000/play/a05m/index.m3u8
-#EXTINF:-1 tvg-id="RealWild.uk@SD" tvg-logo="https://i.imgur.com/T9HHmAO.png" group-title="English Documentary & Wildlife", 161 - Real Wild (1080p)
-https://lds-realwild-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TerraMaterWILD.de@German" tvg-logo="https://i.imgur.com/EbMK3Ph.png" group-title="English Documentary & Wildlife", 162 - Terra Mater WILD (1080p)
-https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="WildTV.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png" group-title="English Documentary & Wildlife", 163 - Wild TV (1080p)
-https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
-#EXTINF:-1 tvg-id="WildEarth.za@SD" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="English Documentary & Wildlife", 164 - WildEarth (1080p)
-https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
-#EXTINF:-1 tvg-id="Wildfire.se@SE" tvg-logo="https://images.pluto.tv/channels/62b9b63d3bbe9000073c0a2d/colorLogoPNG.png" group-title="English Documentary & Wildlife", 165 - Wildfire
-https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8
-#EXTINF:-1 tvg-id="AdventureEarth.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="English Documentary & Wildlife", 166 - Adventure Earth (1080p)
-https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNature.de@DACH" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoPNG.png" group-title="English Documentary & Wildlife", 167 - Pluto TV Nature
-https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
-#EXTINF:-1 tvg-id="SmithsonianChannel.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/SmithsonianChannellogo.png/960px-SmithsonianChannellogo.png" group-title="Infotainment", 168 - Smithsonian Channel
-https://sxcce.dpdns.org/live/31893.m3u8
-#EXTINF:-1 tvg-id="EarthxTV.us" tvg-logo="https://i.imgur.com/ZWWqiCb.png" group-title="Infotainment", 169 - EarthxTV
-https://sxcce.dpdns.org/live/1338197.m3u8
-#EXTINF:-1 tvg-id="OutdoorChannel.us" tvg-logo="https://i.imgur.com/Kh4MWaY.png" group-title="Infotainment", 170 - Outdoor Channel
-https://sxcce.dpdns.org/live/31871.m3u8
-#EXTINF:-1 tvg-id="TheWeatherChannel.us" tvg-logo="https://i.imgur.com/PIaNjfa.png" group-title="Infotainment", 171 - The Weather Channel
-https://sxcce.dpdns.org/live/32227.m3u8
-#EXTINF:-1 tvg-id="NASATV.us" tvg-logo="https://i.imgur.com/ywQRvDc.png" group-title="Infotainment", 172 - NASA TV
-https://sxcce.dpdns.org/live/1370906.m3u8
-#EXTINF:-1 tvg-id="InWonder.nl" tvg-logo="https://cdn.uc.assets.prezly.com/1e0b2617-b145-4489-9d63-ba8438489f26/InWonder_portrait-black.png" group-title="Infotainment", 173 - InWonder
-https://sxcce.dpdns.org/live/1338190.m3u8
-#EXTINF:-1 tvg-id="Wonder.uk" tvg-logo="https://i.imgur.com/LquGNbh.png" group-title="Infotainment", 174 - Wonder
-https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="PopularScience.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png" group-title="Infotainment", 175 - Popular Science
-https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="StarSports2Hindi.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sports18_1_HD.png" group-title="Hindi & Indian Sports", 176 - Star Sports 2 Hindi (1080p)
-https://sxcce.dpdns.org/live/1410911.m3u8
-#EXTINF:-1 tvg-id="StarSports3Hindi.in@SD" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8867/1782284658867-h.jpg" group-title="Hindi & Indian Sports", 177 - Star Sports 3 Hindi (1080p)
-https://sxcce.dpdns.org/live/1470716.m3u8
-#EXTINF:-1 tvg-id="StarSports3Hindi.in@SD" tvg-logo="https://i.imgur.com/dbp2Mig.png" group-title="Hindi & Indian Sports", 178 - Star Sports 3 Hindi (1080p)
-https://sxcce.dpdns.org/live/1470718.m3u8
-#EXTINF:-1 tvg-id="SonyTen3HD.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_3/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi & Indian Sports", 179 - Sony Ten3 HD (1080p)
-https://sxcce.dpdns.org/live/97527.m3u8
-#EXTINF:-1 tvg-id="SonyTen1HD.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png" group-title="Hindi & Indian Sports", 180 - Sony Ten 1 HD (1080p)
-https://sxcce.dpdns.org/live/33613.m3u8
-#EXTINF:-1 tvg-id="SonyTen1HD.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2/images/LOGO_HD/image.png" group-title="Hindi & Indian Sports", 181 - Sony Ten 2 HD (1080p)
-https://sxcce.dpdns.org/live/33614.m3u8
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_Select_1.png" group-title="Hindi & Indian Sports", 182 - Star Sports Select 1
-https://sxcce.dpdns.org/live/1481185.m3u8
-#EXTINF:-1 tvg-id="StarSportsSelect2.in" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h.jpg" group-title="Hindi & Indian Sports", 183 - Star Sports Select 2
-https://sxcce.dpdns.org/live/1481186.m3u8
-#EXTINF:-1 tvg-id="CricketGold.au@SD" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="Other Sports", 184 - Cricket Gold (1080p)
-https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
-#EXTINF:-1 tvg-id="WillowTv.in@SD" tvg-logo="https://i.imgur.com/v7nSm7M.png" group-title="Other Sports", 185 - WillowTv (1080p)
-https://sxcce.dpdns.org/live/5788.m3u8
-#EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Other Sports", 186 - Willow Sports
-https://sxcce.dpdns.org/live/1481176.m3u8
-#EXTINF:-1 tvg-id="WillowXtra.us" tvg-logo="https://i.imgur.com/1aRWrM9.png" group-title="Other Sports", 187 - Willow Xtra
-https://sxcce.dpdns.org/live/1481177.m3u8
-#EXTINF:-1 tvg-id="AstroCricket.my" tvg-logo="https://i.imgur.com/miyMp5p.png" group-title="Other Sports", 188 - Astro Cricket
-https://sxcce.dpdns.org/live/1279147.m3u8
-#EXTINF:-1 tvg-id="SkySportsCricket.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Other Sports", 189 - Sky Sports Cricket
-https://sxcce.dpdns.org/live/1084880.m3u8
-#EXTINF:-1 tvg-id="SkySportsCricket.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Other Sports", 190 - Sky Sports Cricket
-https://sxcce.dpdns.org/live/1481175.m3u8
-#EXTINF:-1 tvg-id="SkySportsCricket.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Other Sports", 191 - Sky Sports Cricket (1080p)
+#EXTINF:-1 tvg-id="MTV.in" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/8633/1786020488633-h.jpg" group-title="Hindi Entertainment", 35 - MTV
+https://sxcce.dpdns.org/live/132016.m3u8
+#EXTINF:-1 tvg-id="EpicTV.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032DV5H.png?lock=720x540" group-title="Hindi Entertainment", 36 - Epic TV
+https://sxcce.dpdns.org/live/33498.m3u8
+#EXTINF:-1 tvg-id="SkySportsCricket.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Cricket Live", 37 - Sky Sports Cricket (1080p)
 https://sxcce.dpdns.org/live/29020.m3u8
-#EXTINF:-1 tvg-id="SuperSportCricket.za" tvg-logo="https://i.imgur.com/0c5Ox0o.png" group-title="Other Sports", 192 - SuperSport Cricket
-https://sxcce.dpdns.org/live/22600.m3u8
-#EXTINF:-1 tvg-id="ATNCricketPlus.ca" tvg-logo="https://i.imgur.com/C4WBetH.png" group-title="Other Sports", 193 - ATN Cricket Plus
-https://sxcce.dpdns.org/live/1481178.m3u8
-#EXTINF:-1 tvg-id="FoxCricket.au@SD" tvg-logo="https://i.imgur.com/V8hb6tJ.png" group-title="Other Sports", 194 - Fox Cricket
+#EXTINF:-1 tvg-id="FoxCricket.au@SD" tvg-logo="https://i.imgur.com/V8hb6tJ.png" group-title="Cricket Live", 38 - Fox Cricket
 https://sxcce.dpdns.org/live/150249.m3u8
-#EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Other Sports", 195 - PTV Sports
+#EXTINF:-1 tvg-id="WillowTv.in@SD" tvg-logo="https://i.imgur.com/v7nSm7M.png" group-title="Cricket Live", 39 - WillowTv (1080p)
+https://sxcce.dpdns.org/live/5788.m3u8
+#EXTINF:-1 tvg-id="AstroCricket.my" tvg-logo="https://i.imgur.com/miyMp5p.png" group-title="Cricket Live", 40 - Astro Cricket
+https://sxcce.dpdns.org/live/1279147.m3u8
+#EXTINF:-1 tvg-id="StarSports1Hindi.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_1_Hindi.png" group-title="Cricket Live", 41 - Star Sports 1 Hindi (1080p)
+https://sxcce.dpdns.org/live/1470716.m3u8
+#EXTINF:-1 tvg-id="StarSports2Hindi.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sports18_1_HD.png" group-title="Cricket Live", 42 - Star Sports 2 Hindi (1080p)
+https://sxcce.dpdns.org/live/1410911.m3u8
+#EXTINF:-1 tvg-id="SonyTen1HD.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png" group-title="Cricket Live", 43 - Sony Ten 1 HD (1080p)
+https://sxcce.dpdns.org/live/33613.m3u8
+#EXTINF:-1 tvg-id="SonyTen1HD.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2/images/LOGO_HD/image.png" group-title="Cricket Live", 44 - Sony Ten 2 HD (1080p)
+https://sxcce.dpdns.org/live/33614.m3u8
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Other Sports", 45 - Willow Sports
+https://sxcce.dpdns.org/live/1481176.m3u8
+#EXTINF:-1 tvg-id="WillowXtra.us" tvg-logo="https://i.imgur.com/1aRWrM9.png" group-title="Other Sports", 46 - Willow Xtra
+https://sxcce.dpdns.org/live/1481177.m3u8
+#EXTINF:-1 tvg-id="SkySportsCricket.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Other Sports", 47 - Sky Sports Cricket
+https://sxcce.dpdns.org/live/1084880.m3u8
+#EXTINF:-1 tvg-id="SkySportsCricket.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Other Sports", 48 - Sky Sports Cricket
+https://sxcce.dpdns.org/live/1481175.m3u8
+#EXTINF:-1 tvg-id="SuperSportCricket.za" tvg-logo="https://i.imgur.com/0c5Ox0o.png" group-title="Other Sports", 49 - SuperSport Cricket
+https://sxcce.dpdns.org/live/22600.m3u8
+#EXTINF:-1 tvg-id="ATNCricketPlus.ca" tvg-logo="https://i.imgur.com/C4WBetH.png" group-title="Other Sports", 50 - ATN Cricket Plus
+https://sxcce.dpdns.org/live/1481178.m3u8
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Other Sports", 51 - PTV Sports
 https://sxcce.dpdns.org/live/1481194.m3u8
-#EXTINF:-1 tvg-id="ASports.pk" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Other Sports", 196 - A Sports
+#EXTINF:-1 tvg-id="ASports.pk" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Other Sports", 52 - A Sports
 https://sxcce.dpdns.org/live/190846.m3u8
-#EXTINF:-1 tvg-id="TNTSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/TNT_Sports%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Other Sports", 197 - TNT Sports
+#EXTINF:-1 tvg-id="TNTSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/TNT_Sports%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Other Sports", 53 - TNT Sports
 https://sxcce.dpdns.org/live/150241.m3u8
-#EXTINF:-1 tvg-id="TNTSports2.br" tvg-logo="https://i.imgur.com/E6pLvOV.png" group-title="Other Sports", 198 - TNT Sports 2
+#EXTINF:-1 tvg-id="TNTSports1.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true" group-title="Other Sports", 54 - TNT Sports 1
+https://sxcce.dpdns.org/live/150241.m3u8
+#EXTINF:-1 tvg-id="TNTSports2.br" tvg-logo="https://i.imgur.com/E6pLvOV.png" group-title="Other Sports", 55 - TNT Sports 2
 https://sxcce.dpdns.org/live/150240.m3u8
-#EXTINF:-1 tvg-id="ESPN.in" tvg-logo="https://i.imgur.com/ZY71cCY.png" group-title="Other Sports", 199 - ESPN
+#EXTINF:-1 tvg-id="TNTSports2.cl" tvg-logo="https://i.imgur.com/nR1oe65.png" group-title="Other Sports", 56 - TNT Sports 2
+https://sxcce.dpdns.org/live/150240.m3u8
+#EXTINF:-1 tvg-id="ESPN.in" tvg-logo="https://i.imgur.com/ZY71cCY.png" group-title="Other Sports", 57 - ESPN
 https://sxcce.dpdns.org/live/32114.m3u8
-#EXTINF:-1 tvg-id="ESPN2.us" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Other Sports", 200 - ESPN 2
+#EXTINF:-1 tvg-id="ESPN2.us" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Other Sports", 58 - ESPN 2
 https://sxcce.dpdns.org/live/32164.m3u8
-#EXTINF:-1 tvg-id="HubSports1.sg" tvg-logo="https://i.imgur.com/bhxPddO.png" group-title="Other Sports", 201 - Hub Sports 1
+#EXTINF:-1 tvg-id="HubSports1.sg" tvg-logo="https://i.imgur.com/bhxPddO.png" group-title="Other Sports", 59 - Hub Sports 1
 https://sxcce.dpdns.org/live/1470711.m3u8
-#EXTINF:-1 tvg-id="HubSports2.sg" tvg-logo="https://i.imgur.com/NceGpxl.png" group-title="Other Sports", 202 - Hub Sports 2
+#EXTINF:-1 tvg-id="HubSports2.sg" tvg-logo="https://i.imgur.com/NceGpxl.png" group-title="Other Sports", 60 - Hub Sports 2
 https://sxcce.dpdns.org/live/1470712.m3u8
-#EXTINF:-1 tvg-id="SkySportsNews.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png" group-title="Other Sports", 203 - Sky Sports News
+#EXTINF:-1 tvg-id="SkySportsNews.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png" group-title="Other Sports", 61 - Sky Sports News
 https://sxcce.dpdns.org/live/1084882.m3u8
-#EXTINF:-1 tvg-id="SkySportsFootball.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png" group-title="Other Sports", 204 - Sky Sports Football
+#EXTINF:-1 tvg-id="SkySportsFootball.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png" group-title="Other Sports", 62 - Sky Sports Football
 https://sxcce.dpdns.org/live/1084881.m3u8
-#EXTINF:-1 tvg-id="SkySportsMainEvent.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png" group-title="Other Sports", 205 - Sky Sports Main Event
+#EXTINF:-1 tvg-id="SkySportsMainEvent.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png" group-title="Other Sports", 63 - Sky Sports Main Event
 https://sxcce.dpdns.org/live/1084884.m3u8
-#EXTINF:-1 tvg-id="SkySportsPremierLeague.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png" group-title="Other Sports", 206 - Sky Sports Premier League
+#EXTINF:-1 tvg-id="SkySportsPremierLeague.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png" group-title="Other Sports", 64 - Sky Sports Premier League
 https://sxcce.dpdns.org/live/1084883.m3u8
-#EXTINF:-1 tvg-id="SkySportsMix.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb4091.png" group-title="Other Sports", 207 - Sky Sports Mix
+#EXTINF:-1 tvg-id="SkySportsMix.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb4091.png" group-title="Other Sports", 65 - Sky Sports Mix
 https://sxcce.dpdns.org/live/1084876.m3u8
-#EXTINF:-1 tvg-id="SkySportsArena.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png" group-title="Other Sports", 208 - Sky Sports Arena
+#EXTINF:-1 tvg-id="SkySportsArena.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png" group-title="Other Sports", 66 - Sky Sports Arena
 https://sxcce.dpdns.org/live/1084878.m3u8
-#EXTINF:-1 tvg-id="SkySportsNFL.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png" group-title="Other Sports", 209 - Sky Sports NFL
+#EXTINF:-1 tvg-id="SkySportsNFL.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png" group-title="Other Sports", 67 - Sky Sports NFL
 https://sxcce.dpdns.org/live/1084877.m3u8
-#EXTINF:-1 tvg-id="SkySportsRacing.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1354.png" group-title="Other Sports", 210 - Sky Sports Racing
+#EXTINF:-1 tvg-id="SkySportsRacing.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1354.png" group-title="Other Sports", 68 - Sky Sports Racing
 https://sxcce.dpdns.org/live/1084874.m3u8
-#EXTINF:-1 tvg-id="SkySportsArena.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png" group-title="Other Sports", 211 - Sky Sports Arena
+#EXTINF:-1 tvg-id="SkySportsArena.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png" group-title="Other Sports", 69 - Sky Sports Arena
 https://sxcce.dpdns.org/live/743273.m3u8
-#EXTINF:-1 tvg-id="SkySportsF1.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png" group-title="Other Sports", 212 - Sky Sports F1
+#EXTINF:-1 tvg-id="SkySportsF1.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png" group-title="Other Sports", 70 - Sky Sports F1
 https://sxcce.dpdns.org/live/34209.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6x2anTA.png" group-title="Other Sports", 213 - Sky sports select
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6x2anTA.png" group-title="Other Sports", 71 - Sky sports select
 https://sxcce.dpdns.org/live/19168.m3u8
-#EXTINF:-1 tvg-id="AstroPremierLeague.my" tvg-logo="https://i.imgur.com/a70NzP2.png" group-title="Other Sports", 214 - Astro Premier League
+#EXTINF:-1 tvg-id="AstroPremierLeague.my" tvg-logo="https://i.imgur.com/a70NzP2.png" group-title="Other Sports", 72 - Astro Premier League
 https://sxcce.dpdns.org/live/29151.m3u8
-#EXTINF:-1 tvg-id="AstroPremierLeague2.my" tvg-logo="https://i.imgur.com/QtsG3ra.png" group-title="Other Sports", 215 - Astro Premier League 2
+#EXTINF:-1 tvg-id="AstroPremierLeague2.my" tvg-logo="https://i.imgur.com/QtsG3ra.png" group-title="Other Sports", 73 - Astro Premier League 2
 https://sxcce.dpdns.org/live/29150.m3u8
-#EXTINF:-1 tvg-id="AstroPremierLeague3.my" tvg-logo="https://i.imgur.com/fGlfHPF.png" group-title="Other Sports", 216 - Astro Premier League 3
+#EXTINF:-1 tvg-id="AstroPremierLeague3.my" tvg-logo="https://i.imgur.com/fGlfHPF.png" group-title="Other Sports", 74 - Astro Premier League 3
 https://sxcce.dpdns.org/live/29149.m3u8
-#EXTINF:-1 tvg-id="FoxSports2.ar" tvg-logo="https://i.imgur.com/oG7HzEf.png" group-title="Other Sports", 217 - Fox Sports 2
+#EXTINF:-1 tvg-id="FoxSports2.ar" tvg-logo="https://i.imgur.com/oG7HzEf.png" group-title="Other Sports", 75 - Fox Sports 2
 https://sxcce.dpdns.org/live/6872.m3u8
-#EXTINF:-1 tvg-id="FoxSports3.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Fox_sports_3_logo.svg/960px-Fox_sports_3_logo.svg.png" group-title="Other Sports", 218 - Fox Sports 3
+#EXTINF:-1 tvg-id="FoxSports3.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Fox_sports_3_logo.svg/960px-Fox_sports_3_logo.svg.png" group-title="Other Sports", 76 - Fox Sports 3
 https://sxcce.dpdns.org/live/6871.m3u8
-#EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Other Sports", 219 - Fox Sports
+#EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Other Sports", 77 - Fox Sports
 https://sxcce.dpdns.org/live/34052.m3u8
-#EXTINF:-1 tvg-id="FoxSports505.au" tvg-logo="https://i.imgur.com/sbooXpg.png" group-title="Other Sports", 220 - Fox Sports 505
+#EXTINF:-1 tvg-id="FoxSports505.au" tvg-logo="https://i.imgur.com/sbooXpg.png" group-title="Other Sports", 78 - Fox Sports 505
 https://sxcce.dpdns.org/live/34053.m3u8
-#EXTINF:-1 tvg-id="FoxSports506.au" tvg-logo="https://i.imgur.com/sbooXpg.png" group-title="Other Sports", 221 - Fox Sports 506
+#EXTINF:-1 tvg-id="FoxSports506.au" tvg-logo="https://i.imgur.com/sbooXpg.png" group-title="Other Sports", 79 - Fox Sports 506
 https://sxcce.dpdns.org/live/34054.m3u8
-#EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Other Sports", 222 - Fox Sports
+#EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Other Sports", 80 - Fox Sports
 https://sxcce.dpdns.org/live/34055.m3u8
-#EXTINF:-1 tvg-id="TNTSports1.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true" group-title="Other Sports", 223 - TNT Sports 1
-https://sxcce.dpdns.org/live/150241.m3u8
-#EXTINF:-1 tvg-id="TNTSports2.cl" tvg-logo="https://i.imgur.com/nR1oe65.png" group-title="Other Sports", 224 - TNT Sports 2
-https://sxcce.dpdns.org/live/150240.m3u8
-#EXTINF:-1 tvg-id="RedBullTV.at" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" group-title="Other Sports", 225 - Red Bull TV
+#EXTINF:-1 tvg-id="CricketGold.au@SD" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="Other Sports", 81 - Cricket Gold (1080p)
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" group-title="Other Sports", 82 - Red Bull TV
 https://sxcce.dpdns.org/live/189679.m3u8
-#EXTINF:-1 tvg-id="SonySportsTen5.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Sports_Ten_5_HD.png" group-title="Sports", 226 - Sony Sports Ten 5 HD (HD)
-https://sxcce.dpdns.org/live/97528.m3u8
-#EXTINF:-1 tvg-id="ETNowSwadesh.in" tvg-logo="https://dtil.tmsimg.com/assets/s143022_ld_h15_aa.png?lock=720x540" group-title="Business", 227 - ET Now Swadesh
-https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etswadesh/etswadesh_master.m3u8
-#EXTINF:-1 tvg-id="CNBCAwaaz.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png" group-title="Business", 228 - CNBC Awaaz
-https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="TravelChannel.cz" tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/e/e4/Travel_Channel_International%282017%29.svg/revision/latest?cb=20250820081027" group-title="General", 229 - Travel Channel
-https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 230 - Hbo max
-https://sxcce.dpdns.org/live/1156240.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 231 - HBO Max
-https://sxcce.dpdns.org/live/1156241.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 232 - HBO MAX
-https://sxcce.dpdns.org/live/1156242.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 233 - HBO MAX
-https://sxcce.dpdns.org/live/1156243.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 234 - HBO MAX
-https://sxcce.dpdns.org/live/1156245.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 235 - HBO MAX
-https://sxcce.dpdns.org/live/1156246.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 236 - HBO MAX
-https://sxcce.dpdns.org/live/1156247.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 237 - HBO MAX
-https://sxcce.dpdns.org/live/1156248.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 238 - HBO MAX
-https://sxcce.dpdns.org/live/1156249.m3u8
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 239 - HBO MAX
-https://sxcce.dpdns.org/live/1156252.m3u8
-#EXTINF:-1 tvg-id="7XMusic.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/7X_Music.png" group-title="Hindi music", 240 - 7X Music
-https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
-#EXTINF:-1 tvg-id="BalleBalle.in" tvg-logo="https://i.imgur.com/oxkkWH5.png" group-title="Hindi music", 241 - Balle Balle
-https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO1.ca" tvg-logo="https://i.imgur.com/2pD6eN6.png" group-title="Other", 242 - HBO 1
-https://sxcce.dpdns.org/live/32209.m3u8
-#EXTINF:-1 tvg-id="HBO2.ca" tvg-logo="https://i.imgur.com/OjisgE1.png" group-title="Other", 243 - HBO 2
-https://sxcce.dpdns.org/live/32210.m3u8
-#EXTINF:-1 tvg-id="HBODefined.in" tvg-logo="https://i.imgur.com/e3b4cSP.png" group-title="Other", 244 - HBO Defined
-https://sxcce.dpdns.org/live/1156255.m3u8
-#EXTINF:-1 tvg-id="HBODefined.in" tvg-logo="https://i.imgur.com/e3b4cSP.png" group-title="Other", 245 - HBO Defined
-https://sxcce.dpdns.org/live/1156254.m3u8
-#EXTINF:-1 tvg-id="StarzEncoreFamily.us" tvg-logo="https://i.imgur.com/B9Yfzdp.png" group-title="Other", 246 - Starz Encore Family
-https://sxcce.dpdns.org/live/32190.m3u8
-#EXTINF:-1 tvg-id="BloombergTV.us" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Other", 247 - Bloomberg TV
-https://sxcce.dpdns.org/live/2280.m3u8
-#EXTINF:-1 tvg-id="BloombergTV.us" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Other", 248 - Bloomberg TV
-https://sxcce.dpdns.org/live/5817.m3u8
-#EXTINF:-1 tvg-id="GoTraveler.us" tvg-logo="https://i.imgur.com/IaRcN1G.png" group-title="Other", 249 - GoTraveler
-https://sxcce.dpdns.org/live/1338194.m3u8
-#EXTINF:-1 tvg-id="AWE.us" tvg-logo="https://i.imgur.com/OjpCtGj.png" group-title="Other", 250 - AWE
-https://sxcce.dpdns.org/live/31917.m3u8
-#EXTINF:-1 tvg-id="MTVLive.us" tvg-logo="https://i.imgur.com/3UByLqb.png" group-title="Other", 251 - MTV Live
-https://sxcce.dpdns.org/live/32050.m3u8
-#EXTINF:-1 tvg-id="StingrayHolidayscapes.ca" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png" group-title="Other", 252 - Stingray Holidayscapes
-https://sxcce.dpdns.org/live/1542524.m3u8
-#EXTINF:-1 tvg-id="StingrayNaturescape.ca" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Other", 253 - Stingray Naturescape
-https://sxcce.dpdns.org/live/31934.m3u8
-#EXTINF:-1 tvg-id="VevoPop.us" tvg-logo="https://i.imgur.com/dZHktKR.png" group-title="Other", 254 - Vevo Pop
-https://sxcce.dpdns.org/live/18859.m3u8
-#EXTINF:-1 tvg-id="VevoCountry.us" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg" group-title="Other", 255 - Vevo Country
-https://sxcce.dpdns.org/live/18874.m3u8
-#EXTINF:-1 tvg-id="ParamountNetwork.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" group-title="Other", 256 - Paramount Network
-https://sxcce.dpdns.org/live/33833.m3u8
-#EXTINF:-1 tvg-id="ParamountChannelOffset.fr" tvg-logo="https://i.imgur.com/hNeTEFm.png" group-title="Other", 257 - Paramount Channel Offset
-https://sxcce.dpdns.org/live/31869.m3u8
-#EXTINF:-1 tvg-id="ABC.us" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Other", 258 - ABC
-https://sxcce.dpdns.org/live/2203.m3u8
-#EXTINF:-1 tvg-id="TheBobRossChannel.us" group-title="Other", 259 - The Bob Ross Channel
-https://sxcce.dpdns.org/live/18846.m3u8
-#EXTINF:-1 tvg-id="MostHaunted.uk" tvg-logo="https://i.imgur.com/hTDvXxZ.png" group-title="Other", 260 - Most Haunted
-https://amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="HauntTV.ca" tvg-logo="https://haunt-tv.com/wp-content/uploads/2022/09/haunt-tv-logo.png" group-title="Other", 261 - HauntTV
-https://amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv/playlist/amg01446-blueantmediacan-haunttvaussam-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="Survivor.us" tvg-logo="https://i.imgur.com/Zz9SgY8.png" group-title="Other", 262 - Survivor
-https://amg00627-amg00627c16-samsung-nz-2811.playouts.now.amagi.tv/playlist/amg00627-banijayfast-survivor-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="PursuitUP.us" tvg-logo="https://i.imgur.com/5Vzwqts.png" group-title="Other", 263 - PursuitUP
-https://d1p1siomv3cm7b.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="ZenLIFEbyStingray.ca" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" group-title="Other", 264 - ZenLIFE by Stingray
-https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayCozyCafe.ca" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s" group-title="Other", 265 - Stingray Cozy Cafe
-https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/960px-PBS_Kids_logo_%282022%29.svg.png" group-title="Other", 266 - NHK World-Japan
-https://cdn.pishow.tv/ott/live/455/master.m3u8
-#EXTINF:-1 tvg-id="ShubhTV.in" tvg-logo="https://dtil.tmsimg.com/assets/s143783_ld_h15_aa.png?lock=720x540" group-title="Other", 267 - Shubh TV
-https://sxcce.dpdns.org/live/33607.m3u8
-#EXTINF:-1 tvg-id="Relax.cz" tvg-logo="https://i.imgur.com/LPLTdd9.png" group-title="Relax", 268 - Relax
-https://sxcce.dpdns.org/live/1206618.m3u8
-#EXTINF:-1 tvg-id="RelaxTV.in" tvg-logo="https://i.imgur.com/yL1XDlv.png" group-title="Relax", 269 - Relax TV
-https://sxcce.dpdns.org/live/1206617.m3u8
-#EXTINF:-1 tvg-id="MyZenNature.fr" tvg-logo="https://i.imgur.com/y2uOyaD.png" group-title="Relax", 270 - MyZen Nature
-https://sxcce.dpdns.org/live/29279.m3u8
-#EXTINF:-1 tvg-id="Relax.cz" tvg-logo="https://i.imgur.com/LPLTdd9.png" group-title="Relax", 271 - Relax forest american
-https://sxcce.dpdns.org/live/1206622.m3u8
-#EXTINF:-1 tvg-id="Relax.cz" tvg-logo="https://i.imgur.com/LPLTdd9.png" group-title="Relax", 272 - Relax Vietnam
-https://sxcce.dpdns.org/live/1206623.m3u8
-#EXTINF:-1 tvg-id="Relax.cz" tvg-logo="https://i.imgur.com/LPLTdd9.png" group-title="Relax", 273 - Relax switzerland
-https://sxcce.dpdns.org/live/1206625.m3u8
-#EXTINF:-1 tvg-id="Relax.cz" tvg-logo="https://i.imgur.com/LPLTdd9.png" group-title="Relax", 274 - Relax flower
-https://sxcce.dpdns.org/live/1206616.m3u8
-#EXTINF:-1 tvg-id="Aastha.in" tvg-logo="https://dtil.tmsimg.com/assets/s158133_ld_h9_ab.png?lock=720x540" group-title="Religious", 275 - Aastha
-https://sxcce.dpdns.org/live/133488.m3u8
-#EXTINF:-1 tvg-id="AasthaBhajan.in" tvg-logo="https://dtil.tmsimg.com/assets/s142514_ld_h15_aa.png?lock=720x540" group-title="Religious", 276 - Aastha Bhajan
-https://sxcce.dpdns.org/live/33444.m3u8
-#EXTINF:-1 tvg-id="ArihantTV.in" tvg-logo="https://i.imgur.com/7r566PQ.png" group-title="Religious", 277 - Arihant TV
-https://sxcce.dpdns.org/live/133486.m3u8
-#EXTINF:-1 tvg-id="ChannelDivya.in" tvg-logo="https://dtil.tmsimg.com/assets/s143010_ld_h15_aa.png?lock=720x540" group-title="Religious", 278 - Channel Divya
-https://sxcce.dpdns.org/live/100043.m3u8
-#EXTINF:-1 group-title="Religious", 279 - Shri Krishna vani
-https://sxcce.dpdns.org/live/131995.m3u8
-#EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk" tvg-logo="https://static.frequency.com/studio/itv/channels/1224-400x200.png" group-title="Science", 280 - Space Live powered by sen
+#EXTINF:-1 tvg-id="Discovery.il" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Discovery_Channel_-Logo_2019.svg/960px-Discovery_Channel-Logo_2019.svg.png" group-title="Hindi Infotainment", 83 - Discovery
+https://sxcce.dpdns.org/live/132018.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 84 - Discovery Channel (India) HD (1080p)
+http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Hindi Infotainment", 85 - Animal Planet
+https://sxcce.dpdns.org/live/33436.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.in" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/5075/1785250005075-h.jpg" group-title="Hindi Infotainment", 86 - National Geographic Wild
+https://sxcce.dpdns.org/live/132014.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nat_Geo_HD.png" group-title="Hindi Infotainment", 87 - National Geographic
+https://sxcce.dpdns.org/live/33440.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.in" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/3329/1786019023329-h.jpg" group-title="Hindi Infotainment", 88 - National Geographic
+https://sxcce.dpdns.org/live/132290.m3u8
+#EXTINF:-1 tvg-id="SonyBBCEarth.in" tvg-logo="https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 89 - Sony BBC Earth
+https://sxcce.dpdns.org/live/5821.m3u8
+#EXTINF:-1 tvg-id="SonyBBCEarth.in" tvg-logo="https://dtil.tmsimg.com/assets/s143800_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 90 - Sony BBC Earth
+https://sxcce.dpdns.org/live/5813.m3u8
+#EXTINF:-1 tvg-id="HistoryTV18.in" tvg-logo="https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 91 - History TV18
+https://sxcce.dpdns.org/live/197504.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-logo="https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 92 - Discovery Science
+https://sxcce.dpdns.org/live/33439.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.in" tvg-logo="https://dtil.tmsimg.com/assets/s159108_ld_h15_aa.png?lock=720x540" group-title="Hindi Infotainment", 93 - Discovery Turbo
+https://sxcce.dpdns.org/live/97535.m3u8
+#EXTINF:-1 tvg-id="SkyNature.it" tvg-logo="https://i.imgur.com/NWKIfXy.png" group-title="Nature", 94 - Sky Nature
+https://sxcce.dpdns.org/live/22283.m3u8
+#EXTINF:-1 tvg-id="ViasatNature.bg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" group-title="Nature", 95 - Viasat Nature
+https://sxcce.dpdns.org/live/2752.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Nature", 96 - NatureTime
+https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.uk@US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="Nature", 97 - BBC Earth US (1080p)
+https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@4K" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Nature", 98 - Love Nature 4K (2160p) [Geo-blocked]
+https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca@UK" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Nature", 99 - NatureTime UK (1080p)
+https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="INWILD.nl@SD" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" group-title="Nature", 100 - INWILD (1080p)
+https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="TerraMaterWILD.de@German" tvg-logo="https://i.imgur.com/EbMK3Ph.png" group-title="Nature", 101 - Terra Mater WILD (1080p)
+https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="WildEarth.za@SD" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="Nature", 102 - WildEarth (1080p)
+https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+#EXTINF:-1 tvg-id="AdventureEarth.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="Nature", 103 - Adventure Earth (1080p)
+https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
+#EXTINF:-1 tvg-id="EarthxTV.us" tvg-logo="https://i.imgur.com/ZWWqiCb.png" group-title="Nature", 104 - EarthxTV
+https://sxcce.dpdns.org/live/1338197.m3u8
+#EXTINF:-1 tvg-id="RealWild.uk@SD" tvg-logo="https://i.imgur.com/T9HHmAO.png" group-title="Nature", 105 - Real Wild (1080p)
+https://lds-realwild-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScience.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="English Documentary & Wildlife", 106 - Discovery Science (1080p)
+http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+#EXTINF:-1 tvg-id="HorizonsWild.us@SD" tvg-logo="https://neotch.com/wp-content/uploads/2019/11/story1-e1756948119273-720x720.png" group-title="English Documentary & Wildlife", 107 - Horizons Wild (1080p)
+http://190.60.41.52:25000/play/a05m/index.m3u8
+#EXTINF:-1 tvg-id="Wildfire.se@SE" tvg-logo="https://images.pluto.tv/channels/62b9b63d3bbe9000073c0a2d/colorLogoPNG.png" group-title="English Documentary & Wildlife", 108 - Wildfire
+https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8
+#EXTINF:-1 tvg-id="PlutoTVNature.de@DACH" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoPNG.png" group-title="English Documentary & Wildlife", 109 - Pluto TV Nature
+https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscovery.in" tvg-logo="https://dtil.tmsimg.com/assets/s157811_ld_h15_aa.png?lock=720x540" group-title="Documentary", 110 - Investigation Discovery
+https://sxcce.dpdns.org/live/33515.m3u8
+#EXTINF:-1 tvg-id="DocuBox.nl" tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="Documentary", 111 - DocuBox
+https://sxcce.dpdns.org/live/6644.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="Documentary", 112 - CGTN Documentary
+https://sxcce.dpdns.org/live/1174760.m3u8
+#EXTINF:-1 tvg-id="CuriosityNOW.de" tvg-logo="https://i.imgur.com/gJ9eMaG.png" group-title="Documentary", 113 - Curiosity NOW
+https://sxcce.dpdns.org/live/1338204.m3u8
+#EXTINF:-1 tvg-id="AmericanHeroesChannel.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" group-title="Documentary", 114 - American Heroes Channel
+https://sxcce.dpdns.org/live/2204.m3u8
+#EXTINF:-1 tvg-id="DocumentaryChannel.ca" tvg-logo="https://i.imgur.com/4YyMaxh.png" group-title="Documentary", 115 - Documentary Channel
+https://sxcce.dpdns.org/live/1338200.m3u8
+#EXTINF:-1 tvg-id="SmithsonianChannel.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/SmithsonianChannellogo.png/960px-SmithsonianChannellogo.png" group-title="Infotainment", 116 - Smithsonian Channel
+https://sxcce.dpdns.org/live/31893.m3u8
+#EXTINF:-1 tvg-id="TheWeatherChannel.us" tvg-logo="https://i.imgur.com/PIaNjfa.png" group-title="Infotainment", 117 - The Weather Channel
+https://sxcce.dpdns.org/live/32227.m3u8
+#EXTINF:-1 tvg-id="NASATV.us" tvg-logo="https://i.imgur.com/ywQRvDc.png" group-title="Infotainment", 118 - NASA TV
+https://sxcce.dpdns.org/live/1370906.m3u8
+#EXTINF:-1 tvg-id="InWonder.nl" tvg-logo="https://cdn.uc.assets.prezly.com/1e0b2617-b145-4489-9d63-ba8438489f26/InWonder_portrait-black.png" group-title="Infotainment", 119 - InWonder
+https://sxcce.dpdns.org/live/1338190.m3u8
+#EXTINF:-1 tvg-id="Wonder.uk" tvg-logo="https://i.imgur.com/LquGNbh.png" group-title="Infotainment", 120 - Wonder
+https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PopularScience.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png" group-title="Infotainment", 121 - Popular Science
+https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ForensicFiles.us" tvg-logo="https://i.imgur.com/V5vvuLK.png" group-title="English Documentary & Animal", 122 - Forensic Files
+https://sxcce.dpdns.org/live/18638.m3u8
+#EXTINF:-1 tvg-id="OxygenTrueCrime.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oxygen_TV_%282017_Logo%29.svg/960px-Oxygen_TV_%282017_Logo%29.svg.png" group-title="English Documentary & Animal", 123 - Oxygen True Crime
+https://sxcce.dpdns.org/live/935294.m3u8
+#EXTINF:-1 tvg-id="DangerTV.us" tvg-logo="https://i.imgur.com/4aTk45R.png" group-title="English Documentary & Animal", 124 - Danger TV
+https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk" tvg-logo="https://static.frequency.com/studio/itv/channels/1224-400x200.png" group-title="Science", 125 - Space Live powered by sen
 https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="DroneTV.us" tvg-logo="https://i.ibb.co/S71C9RJC/dronetv.webp" group-title="Science", 281 - DroneTV
+#EXTINF:-1 tvg-id="DroneTV.us" tvg-logo="https://i.ibb.co/S71C9RJC/dronetv.webp" group-title="Science", 126 - DroneTV
 https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540" group-title="English News", 282 - BBC News
+#EXTINF:-1 tvg-id="MGMPlusHits.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/MGM%2B_Hits_2023.svg/960px-MGM%2B_Hits_2023.svg.png" group-title="English Movies", 127 - MGM+ Hits
+https://sxcce.dpdns.org/live/5330.m3u8
+#EXTINF:-1 tvg-id="AMC.bo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="English Movies", 128 - AMC
+https://sxcce.dpdns.org/live/6679.m3u8
+#EXTINF:-1 tvg-id="AMCPlus.us" tvg-logo="https://i.imgur.com/abtANyj.png" group-title="English Movies", 129 - AMC+
+https://sxcce.dpdns.org/live/31945.m3u8
+#EXTINF:-1 tvg-id="GREATaction.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3708.png" group-title="English Movies", 130 - GREAT! action
+https://sxcce.dpdns.org/live/1345642.m3u8
+#EXTINF:-1 tvg-id="SonyMovies.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="English Movies", 131 - Sony Movies
+https://sxcce.dpdns.org/live/164892.m3u8
+#EXTINF:-1 tvg-id="SonyMovies.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="English Movies", 132 - Sony Movies
+https://sxcce.dpdns.org/live/32195.m3u8
+#EXTINF:-1 tvg-id="CTVSciFiChannel.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/CTV_Sci-Fi_Channel_2019.svg/960px-CTV_Sci-Fi_Channel_2019.svg.png" group-title="English Movies", 133 - CTV Sci-Fi Channel
+https://sxcce.dpdns.org/live/31694.m3u8
+#EXTINF:-1 tvg-id="CoziTV.us" tvg-logo="https://i.imgur.com/dv6GQY7.png" group-title="English Movies", 134 - Cozi TV
+https://sxcce.dpdns.org/live/32211.m3u8
+#EXTINF:-1 tvg-id="HBOFamily.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="English Movies", 135 - HBO Family
+https://sxcce.dpdns.org/live/31953.m3u8
+#EXTINF:-1 tvg-id="WildTV.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png" group-title="English Movies", 136 - Wild TV (1080p)
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
+#EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi & English Movies", 137 - Zee Cinema HD (1080p)
+https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+#EXTINF:-1 tvg-id="Andpictures.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022J67R.png?lock=720x540" group-title="Hindi & English Movies", 138 - &pictures
+https://sxcce.dpdns.org/live/96672.m3u8
+#EXTINF:-1 tvg-id="SonyMax.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 139 - Sony Max (720p)
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+#EXTINF:-1 tvg-id="StarGold.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="Hindi & English Movies", 140 - Star Gold
+https://sxcce.dpdns.org/live/96662.m3u8
+#EXTINF:-1 tvg-id="StarGoldSelect.in" tvg-logo="https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 141 - Star Gold Select
+https://sxcce.dpdns.org/live/96661.m3u8
+#EXTINF:-1 tvg-id="StarGold2.in" tvg-logo="https://dtil.tmsimg.com/assets/s158297_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 142 - Star Gold 2
+https://sxcce.dpdns.org/live/33617.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in" tvg-logo="https://dtil.tmsimg.com/assets/s143829_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 143 - Star Movies
+https://sxcce.dpdns.org/live/33618.m3u8
+#EXTINF:-1 tvg-id="StarMoviesSelect.in" tvg-logo="https://dtil.tmsimg.com/assets/s143830_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 144 - Star Movies Select
+https://sxcce.dpdns.org/live/100035.m3u8
+#EXTINF:-1 tvg-id="SonyPix.in" tvg-logo="https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 145 - Sony Pix
+https://sxcce.dpdns.org/live/96663.m3u8
+#EXTINF:-1 tvg-id="MNPlus.mn" tvg-logo="https://new.skytel.mn/uploads/channel/mn-676145a957d06.jpeg" group-title="Hindi & English Movies", 146 - MN+
+https://sxcce.dpdns.org/live/33547.m3u8
+#EXTINF:-1 tvg-id="MNX.in" tvg-logo="https://dtil.tmsimg.com/assets/s147570_ld_h15_aa.png?lock=720x540" group-title="Hindi & English Movies", 147 - MNX
+https://sxcce.dpdns.org/live/132017.m3u8
+#EXTINF:-1 tvg-id="AmericanHorrors.us" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" group-title="Hindi & English Movies", 148 - American Horrors
+https://sxcce.dpdns.org/live/1266.m3u8
+#EXTINF:-1 tvg-id="HBOHits.us" tvg-logo="https://static.hbo.com/2025-09/HBO_Hits_Plex_Logo_bw.svg" group-title="Hindi Movies", 149 - HBO Hits
+https://sxcce.dpdns.org/live/32208.m3u8
+#EXTINF:-1 tvg-id="HBO.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Hindi Movies", 150 - HBO
+https://sxcce.dpdns.org/live/91196.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Logo.jpg" group-title="Hindi Movies", 151 - Hbo max
+https://sxcce.dpdns.org/live/1156248.m3u8
+#EXTINF:-1 tvg-id="CinemaxAction.us" tvg-logo="https://i.ibb.co/6JL79rbZ/IMG-2472.png" group-title="Hindi Movies", 152 - Cinemax Action
+https://sxcce.dpdns.org/live/31176.m3u8
+#EXTINF:-1 tvg-id="Cinemax.br" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Hindi Movies", 153 - Cinemax
+https://sxcce.dpdns.org/live/32198.m3u8
+#EXTINF:-1 tvg-id="MoreMax.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/MoreMax_Logo.svg/960px-MoreMax_Logo.svg.png" group-title="Hindi Movies", 154 - MoreMax
+https://sxcce.dpdns.org/live/2215.m3u8
+#EXTINF:-1 tvg-id="OuterMax.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/OuterMax_Logo.svg/960px-OuterMax_Logo.svg.png" group-title="Hindi Movies", 155 - OuterMax
+https://sxcce.dpdns.org/live/2215.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Starz_2022.svg/960px-Starz_2022.svg.png" group-title="Hindi Movies", 156 - Starz
+https://sxcce.dpdns.org/live/31174.m3u8
+#EXTINF:-1 tvg-id="StarzEncore.us" tvg-logo="https://i.imgur.com/5ieoKO1.png" group-title="Hindi Movies", 157 - Starz Encore
+https://sxcce.dpdns.org/live/32189.m3u8
+#EXTINF:-1 tvg-id="Starz1.ca" tvg-logo="https://i.imgur.com/Crc1DgP.png" group-title="Hindi Movies", 158 - Starz 1
+https://sxcce.dpdns.org/live/164133.m3u8
+#EXTINF:-1 tvg-id="StarzEncoreAction.us" tvg-logo="https://i.imgur.com/wIf4X0i.png" group-title="Hindi Movies", 159 - Starz Encore Action
+https://sxcce.dpdns.org/live/32188.m3u8
+#EXTINF:-1 tvg-id="ParamountPluswithShowtime.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png" group-title="Hindi Movies", 160 - Paramount+ with Showtime
+https://sxcce.dpdns.org/live/1401992.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaPremiere.uk" tvg-logo="https://i.imgur.com/Di39qLn.png" group-title="Hindi Movies", 161 - Sky Cinema Premiere
+https://sxcce.dpdns.org/live/29053.m3u8
+#EXTINF:-1 tvg-id="FilmRiseAction.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1965c90b-04e6-4124-bfc0-7a6226a8f0ab/FilmRise_Action_1500x1000_Light_Logo.png" group-title="Hindi Movies", 162 - FilmRise Action
+https://sxcce.dpdns.org/live/18742.m3u8
+#EXTINF:-1 tvg-id="FilmRiseTrueCrime.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/df6011f2-06eb-40c0-a217-8bfd437b7f03/FilmRise_TrueCrime_1500x1000_Light_Logo.png" group-title="Hindi Movies", 163 - FilmRise True Crime
+https://sxcce.dpdns.org/live/18696.m3u8
+#EXTINF:-1 tvg-id="ScreamboxTV.us" tvg-logo="https://i.imgur.com/MghRT59.png" group-title="Horror movies", 164 - Screambox TV
+https://wurlcineverse.global.transmit.live/hls/678864b20b2848c81efe74be/v1/cinedigm_entertainment_corp_screamboxtv_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="ScaresbyShudder.us" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg" group-title="Horror movies", 165 - Scares by Shudder
+https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="DarkMatterTV.us" tvg-logo="https://i.imgur.com/9K8T3ND.png" group-title="Horror movies", 166 - Dark Matter TV
+https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8
+#EXTINF:-1 tvg-id="GravitasMovies.us" tvg-logo="https://i.imgur.com/H2hD4vT.png" group-title="Horror movies", 167 - Gravitas Movies
+https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
+#EXTINF:-1 tvg-id="MidnightPulp.us" tvg-logo="https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png" group-title="Horror movies", 168 - Midnight Pulp
+https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="MovieMusicbyStingray.ca" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="Music", 169 - Movie Music by Stingray
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayAlternative.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music", 170 - Stingray Alternative
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayEasyListening.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music", 171 - Stingray Easy Listening
+https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayGreatestHolidayHits.us" tvg-logo="https://i.imgur.com/Hz2d6og.png" group-title="Music", 172 - Stingray Greatest Holiday Hits
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8
+#EXTINF:-1 tvg-id="StingrayHitList.ca" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Music", 173 - Stingray Hit List
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8
+#EXTINF:-1 tvg-id="StingrayHolidayHits.ca" tvg-logo="https://i.imgur.com/4xVVKH8.png" group-title="Music", 174 - Stingray Holiday Hits
+https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayHotCountry.ca" tvg-logo="https://i.imgur.com/PZhxyIT.png" group-title="Music", 175 - Stingray Hot Country
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayiConcerts.ca" tvg-logo="https://i.imgur.com/GKc7RFz.png" group-title="Music", 176 - Stingray iConcerts
+https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
+#EXTINF:-1 tvg-id="StingrayPopAdult.ca" tvg-logo="https://i.imgur.com/H2ugC9L.png" group-title="Music", 177 - Stingray Pop Adult
+https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayTheSpa.ca" tvg-logo="https://i.imgur.com/ywAN923.png" group-title="Music", 178 - Stingray The Spa
+https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayStargaze.ca" tvg-logo="https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png" group-title="Music", 179 - Stingray Stargaze
+https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="StingraySoulStorm.ca" tvg-logo="https://i.imgur.com/dU1KC3f.png" group-title="Music", 180 - Stingray Soul Storm
+https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayTodaysKPop.ca" tvg-logo="https://i.imgur.com/mMbntB5.png" group-title="Music", 181 - Stingray Today's K-Pop
+https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="BOXTV.bg" tvg-logo="https://i.imgur.com/swFzesA.png" group-title="Music", 182 - BOX TV
+http://213.91.179.28:8000/play/a0an
+#EXTINF:-1 tvg-id="DanceTVDeepHouseDistrict.ee" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dhd-logo-GjMR8ITxgPd9PDBLDf0I87dajJTZnb.png" group-title="Music", 183 - DanceTV Deep House District
+https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
+#EXTINF:-1 tvg-id="DanceTVHouseFloor.ee" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png" group-title="Music", 184 - DanceTV House Floor
+https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKids.in" tvg-logo="https://dtil.tmsimg.com/assets/s159011_ld_h15_aa.png?lock=720x540" group-title="Kids", 185 - Discovery Kids
+https://sxcce.dpdns.org/live/33489.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nick.png" group-title="Kids", 186 - Nickelodeon
+https://sxcce.dpdns.org/live/132012.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Cartoon_Network.png" group-title="Kids", 187 - Cartoon Network
+https://sxcce.dpdns.org/live/3219.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkHDPlus.in" tvg-logo="https://i.imgur.com/pH6ao2T.png" group-title="Kids", 188 - Cartoon Network HD+ (HD)
+https://sxcce.dpdns.org/live/18364.m3u8
+#EXTINF:-1 tvg-id="Pogo.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pogo.png" group-title="Kids", 189 - Pogo
+https://sxcce.dpdns.org/live/132010.m3u8
+#EXTINF:-1 tvg-id="SonyYay.in" tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" group-title="Kids", 190 - Sony Yay!
+https://sxcce.dpdns.org/live/5812.m3u8
+#EXTINF:-1 tvg-id="HungamaTV.in" tvg-logo="https://dtil.tmsimg.com/assets/s143150_ld_h15_aa.png?lock=720x540" group-title="Kids", 191 - Hungama TV
+https://sxcce.dpdns.org/live/1455352.m3u8
+#EXTINF:-1 group-title="Kids", 192 - Starz encore kids
+https://sxcce.dpdns.org/live/32186.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Kids", 193 - BabyTV
+https://sxcce.dpdns.org/live/31949.m3u8
+#EXTINF:-1 tvg-id="CBBC.uk" tvg-logo="https://i.imgur.com/tk8G4CU.png" group-title="Kids", 194 - CBBC
+https://sxcce.dpdns.org/live/2283.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Kids", 195 - Cartoonito
+https://sxcce.dpdns.org/live/34318.m3u8
+#EXTINF:-1 tvg-id="FunBox.cl" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfA8c7azvObSS8VcFnd-xuHh3mcXezXPqgz5R0BFtxuZhYQ8Kovg5DMsY&s=10" group-title="Kids", 196 - FunBox
+https://webtvstream.bhtelecom.ba/funbox.m3u8
+#EXTINF:-1 tvg-id="TLC.in" tvg-logo="https://dtil.tmsimg.com/assets/s123500_ld_h15_aa.png?lock=720x540" group-title="Lifestyle", 197 - TLC
+http://45.251.32.131:8096/TLC_HD/index.m3u8
+#EXTINF:-1 tvg-id="FYI.us" tvg-logo="https://i.ibb.co/zWBsG1kx/IMG-2211.png" group-title="Lifestyle", 198 - FYI
+https://sxcce.dpdns.org/live/31892.m3u8
+#EXTINF:-1 tvg-id="Foodxp.uk" tvg-logo="https://i.imgur.com/zOWog5j.png" group-title="Lifestyle", 199 - Foodxp
+https://techtraveleat.in/stream.m3u8?id=foodxp
+#EXTINF:-1 tvg-id="Foody.il" tvg-logo="https://images.open-epg.com/18748363.png" group-title="Lifestyle", 200 - Foody
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FoodFood.in" tvg-logo="https://i.imgur.com/J930pA1.png" group-title="Lifestyle", 201 - Food Food
+https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8
+#EXTINF:-1 tvg-id="Tastemade.us" tvg-logo="https://i.imgur.com/xP7Ehn8.png" group-title="Lifestyle", 202 - Tastemade
+https://sxcce.dpdns.org/live/31899.m3u8
+#EXTINF:-1 tvg-id="TastemadeBrasil.us" tvg-logo="https://i.imgur.com/FPy4zF4.png" group-title="Lifestyle", 203 - Tastemade home
+https://sxcce.dpdns.org/live/18768.m3u8
+#EXTINF:-1 tvg-id="GustoTV.ca" tvg-logo="https://i.imgur.com/swUX3hQ.png" group-title="Lifestyle", 204 - Gusto TV
+https://sxcce.dpdns.org/live/45300.m3u8
+#EXTINF:-1 tvg-id="CookingChannel.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cooking_Channel.svg/960px-Cooking_Channel.svg.png" group-title="Lifestyle", 205 - Cooking Channel
+https://sxcce.dpdns.org/live/31898.m3u8
+#EXTINF:-1 tvg-id="DensFoodChannel.id" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg" group-title="Lifestyle", 206 - Dens Food Channel
+https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/Food_Network_logo.svg" group-title="Lifestyle", 207 - Food Network
+http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="HGTV.au" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Lifestyle", 208 - HGTV
+https://sxcce.dpdns.org/live/5290.m3u8
+#EXTINF:-1 tvg-id="Fashion.ua" tvg-logo="https://ukrtvr.org/images/%D1%82%D0%B5%D0%BB%D0%B5%D0%B2%D0%B5%D0%B6%D1%96/%D1%81%D1%82%D0%B0%D1%80%D1%96_%D0%BB%D0%BE%D0%B3%D0%BE/FASHION%20TV%20UKRAINE/FASHION%20TV%20UKRAINE.png" group-title="Lifestyle", 209 - Fashion
+https://sxcce.dpdns.org/live/160310.m3u8
+#EXTINF:-1 tvg-id="GlobalFashionChannel.us" tvg-logo="https://i.imgur.com/s4eGYEP.jpg" group-title="Lifestyle", 210 - Global Fashion Channel
+https://sxcce.dpdns.org/live/160310.m3u8
+#EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr" tvg-logo="https://i.imgur.com/GFTAN5Q.png" group-title="Lifestyle", 211 - FashionTV Paris L'Original
+https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+#EXTINF:-1 tvg-id="FashionBox.nl" tvg-logo="https://i.imgur.com/Taqj4yi.png" group-title="Lifestyle", 212 - FashionBox
+https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="UTV.cl" tvg-logo="https://i.imgur.com/ZJNSpfZ.png" group-title="Lifestyle", 213 - UTV
+https://sxcce.dpdns.org/live/132004.m3u8
+#EXTINF:-1 tvg-id="Home4K.ru" tvg-logo="https://i.imgur.com/3UXk7JR.png" group-title="Lifestyle", 214 - Home 4K (4K)
+http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="ScreenDreams.us" tvg-logo="https://i.imgur.com/AHIo9oz.png" group-title="Lifestyle", 215 - Screen Dreams
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240
+#EXTINF:-1 tvg-id="MyZenTV.fr" tvg-logo="https://i.imgur.com/fIi8o0C.png" group-title="Lifestyle", 216 - MyZen TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="PalmBeachesTV.us" tvg-logo="https://i.imgur.com/kBol4Pf.png" group-title="Lifestyle", 217 - Palm Beaches TV
+https://live.feed.thepalmbeaches.tv/index.m3u8
+#EXTINF:-1 tvg-id="StarSports3Hindi.in@SD" tvg-logo="https://i.imgur.com/dbp2Mig.png" group-title="Hindi & Indian Sports", 218 - Star Sports 3 Hindi (1080p)
+https://sxcce.dpdns.org/live/1470718.m3u8
+#EXTINF:-1 tvg-id="SonyTen3HD.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_3/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi & Indian Sports", 219 - Sony Ten3 HD (1080p)
+https://sxcce.dpdns.org/live/97527.m3u8
+#EXTINF:-1 tvg-id="StarSportsSelect1.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_Select_1.png" group-title="Hindi & Indian Sports", 220 - Star Sports Select 1
+https://sxcce.dpdns.org/live/1481185.m3u8
+#EXTINF:-1 tvg-id="StarSportsSelect2.in" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h.jpg" group-title="Hindi & Indian Sports", 221 - Star Sports Select 2
+https://sxcce.dpdns.org/live/1481186.m3u8
+#EXTINF:-1 tvg-id="SonySportsTen5.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Sports_Ten_5_HD.png" group-title="Hindi & Indian Sports", 222 - Sony Sports Ten 5 HD (HD)
+https://sxcce.dpdns.org/live/97528.m3u8
+#EXTINF:-1 tvg-id="ETNowSwadesh.in" tvg-logo="https://dtil.tmsimg.com/assets/s143022_ld_h15_aa.png?lock=720x540" group-title="Business", 223 - ET Now Swadesh
+https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etswadesh/etswadesh_master.m3u8
+#EXTINF:-1 tvg-id="CNBCAwaaz.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png" group-title="Business", 224 - CNBC Awaaz
+https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 225 - Hbo max
+https://sxcce.dpdns.org/live/1156240.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 226 - HBO Max
+https://sxcce.dpdns.org/live/1156241.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 227 - HBO MAX
+https://sxcce.dpdns.org/live/1156242.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 228 - HBO MAX
+https://sxcce.dpdns.org/live/1156243.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 229 - HBO MAX
+https://sxcce.dpdns.org/live/1156245.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 230 - HBO MAX
+https://sxcce.dpdns.org/live/1156246.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 231 - HBO MAX
+https://sxcce.dpdns.org/live/1156247.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 232 - HBO MAX
+https://sxcce.dpdns.org/live/1156248.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 233 - HBO MAX
+https://sxcce.dpdns.org/live/1156249.m3u8
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2022/01/HBO-Max-Emblem.png" group-title="HBO ON DEMAND", 234 - HBO MAX
+https://sxcce.dpdns.org/live/1156252.m3u8
+#EXTINF:-1 tvg-id="7XMusic.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/7X_Music.png" group-title="Hindi music", 235 - 7X Music
+https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
+#EXTINF:-1 tvg-id="BalleBalle.in" tvg-logo="https://i.imgur.com/oxkkWH5.png" group-title="Hindi music", 236 - Balle Balle
+https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO1.ca" tvg-logo="https://i.imgur.com/2pD6eN6.png" group-title="Other", 237 - HBO 1
+https://sxcce.dpdns.org/live/32209.m3u8
+#EXTINF:-1 tvg-id="HBO2.ca" tvg-logo="https://i.imgur.com/OjisgE1.png" group-title="Other", 238 - HBO 2
+https://sxcce.dpdns.org/live/32210.m3u8
+#EXTINF:-1 tvg-id="HBODefined.in" tvg-logo="https://i.imgur.com/e3b4cSP.png" group-title="Other", 239 - HBO Defined
+https://sxcce.dpdns.org/live/1156255.m3u8
+#EXTINF:-1 tvg-id="HBODefined.in" tvg-logo="https://i.imgur.com/e3b4cSP.png" group-title="Other", 240 - HBO Defined
+https://sxcce.dpdns.org/live/1156254.m3u8
+#EXTINF:-1 tvg-id="StarzEncoreFamily.us" tvg-logo="https://i.imgur.com/B9Yfzdp.png" group-title="Other", 241 - Starz Encore Family
+https://sxcce.dpdns.org/live/32190.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Other", 242 - Bloomberg TV
+https://sxcce.dpdns.org/live/2280.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Other", 243 - Bloomberg TV
+https://sxcce.dpdns.org/live/5817.m3u8
+#EXTINF:-1 tvg-id="AWE.us" tvg-logo="https://i.imgur.com/OjpCtGj.png" group-title="Other", 244 - AWE
+https://sxcce.dpdns.org/live/31917.m3u8
+#EXTINF:-1 tvg-id="MTVLive.us" tvg-logo="https://i.imgur.com/3UByLqb.png" group-title="Other", 245 - MTV Live
+https://sxcce.dpdns.org/live/32050.m3u8
+#EXTINF:-1 tvg-id="StingrayHolidayscapes.ca" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png" group-title="Other", 246 - Stingray Holidayscapes
+https://sxcce.dpdns.org/live/1542524.m3u8
+#EXTINF:-1 tvg-id="StingrayNaturescape.ca" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Other", 247 - Stingray Naturescape
+https://sxcce.dpdns.org/live/31934.m3u8
+#EXTINF:-1 tvg-id="VevoPop.us" tvg-logo="https://i.imgur.com/dZHktKR.png" group-title="Other", 248 - Vevo Pop
+https://sxcce.dpdns.org/live/18859.m3u8
+#EXTINF:-1 tvg-id="VevoCountry.us" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg" group-title="Other", 249 - Vevo Country
+https://sxcce.dpdns.org/live/18874.m3u8
+#EXTINF:-1 tvg-id="ParamountNetwork.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" group-title="Other", 250 - Paramount Network
+https://sxcce.dpdns.org/live/33833.m3u8
+#EXTINF:-1 tvg-id="ParamountChannelOffset.fr" tvg-logo="https://i.imgur.com/hNeTEFm.png" group-title="Other", 251 - Paramount Channel Offset
+https://sxcce.dpdns.org/live/31869.m3u8
+#EXTINF:-1 tvg-id="ABC.us" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Other", 252 - ABC
+https://sxcce.dpdns.org/live/2203.m3u8
+#EXTINF:-1 tvg-id="TheBobRossChannel.us" group-title="Other", 253 - The Bob Ross Channel
+https://sxcce.dpdns.org/live/18846.m3u8
+#EXTINF:-1 tvg-id="MostHaunted.uk" tvg-logo="https://i.imgur.com/hTDvXxZ.png" group-title="Other", 254 - Most Haunted
+https://amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HauntTV.ca" tvg-logo="https://haunt-tv.com/wp-content/uploads/2022/09/haunt-tv-logo.png" group-title="Other", 255 - HauntTV
+https://amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv/playlist/amg01446-blueantmediacan-haunttvaussam-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="Survivor.us" tvg-logo="https://i.imgur.com/Zz9SgY8.png" group-title="Other", 256 - Survivor
+https://amg00627-amg00627c16-samsung-nz-2811.playouts.now.amagi.tv/playlist/amg00627-banijayfast-survivor-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="PursuitUP.us" tvg-logo="https://i.imgur.com/5Vzwqts.png" group-title="Other", 257 - PursuitUP
+https://d1p1siomv3cm7b.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="ZenLIFEbyStingray.ca" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" group-title="Other", 258 - ZenLIFE by Stingray
+https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayCozyCafe.ca" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s" group-title="Other", 259 - Stingray Cozy Cafe
+https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="Relax.cz" tvg-logo="https://i.imgur.com/LPLTdd9.png" group-title="Relax", 260 - Relax
+https://sxcce.dpdns.org/live/1206618.m3u8
+#EXTINF:-1 tvg-id="RelaxTV.in" tvg-logo="https://i.imgur.com/yL1XDlv.png" group-title="Relax", 261 - Relax TV
+https://sxcce.dpdns.org/live/1206617.m3u8
+#EXTINF:-1 tvg-id="MyZenNature.fr" tvg-logo="https://i.imgur.com/y2uOyaD.png" group-title="Relax", 262 - MyZen Nature
+https://sxcce.dpdns.org/live/29279.m3u8
+#EXTINF:-1 tvg-id="Relax.cz" tvg-logo="https://i.imgur.com/LPLTdd9.png" group-title="Relax", 263 - Relax forest american
+https://sxcce.dpdns.org/live/1206622.m3u8
+#EXTINF:-1 tvg-id="Relax.cz" tvg-logo="https://i.imgur.com/LPLTdd9.png" group-title="Relax", 264 - Relax Vietnam
+https://sxcce.dpdns.org/live/1206623.m3u8
+#EXTINF:-1 tvg-id="Relax.cz" tvg-logo="https://i.imgur.com/LPLTdd9.png" group-title="Relax", 265 - Relax switzerland
+https://sxcce.dpdns.org/live/1206625.m3u8
+#EXTINF:-1 tvg-id="Relax.cz" tvg-logo="https://i.imgur.com/LPLTdd9.png" group-title="Relax", 266 - Relax flower
+https://sxcce.dpdns.org/live/1206616.m3u8
+#EXTINF:-1 tvg-id="ShubhTV.in" tvg-logo="https://dtil.tmsimg.com/assets/s143783_ld_h15_aa.png?lock=720x540" group-title="Religious", 267 - Shubh TV
+https://sxcce.dpdns.org/live/33607.m3u8
+#EXTINF:-1 tvg-id="Aastha.in" tvg-logo="https://dtil.tmsimg.com/assets/s158133_ld_h9_ab.png?lock=720x540" group-title="Religious", 268 - Aastha
+https://sxcce.dpdns.org/live/133488.m3u8
+#EXTINF:-1 tvg-id="AasthaBhajan.in" tvg-logo="https://dtil.tmsimg.com/assets/s142514_ld_h15_aa.png?lock=720x540" group-title="Religious", 269 - Aastha Bhajan
+https://sxcce.dpdns.org/live/33444.m3u8
+#EXTINF:-1 tvg-id="ArihantTV.in" tvg-logo="https://i.imgur.com/7r566PQ.png" group-title="Religious", 270 - Arihant TV
+https://sxcce.dpdns.org/live/133486.m3u8
+#EXTINF:-1 tvg-id="ChannelDivya.in" tvg-logo="https://dtil.tmsimg.com/assets/s143010_ld_h15_aa.png?lock=720x540" group-title="Religious", 271 - Channel Divya
+https://sxcce.dpdns.org/live/100043.m3u8
+#EXTINF:-1 group-title="Religious", 272 - Shri Krishna vani
+https://sxcce.dpdns.org/live/131995.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540" group-title="English News", 273 - BBC News
 https://sxcce.dpdns.org/live/29112.m3u8
-#EXTINF:-1 tvg-id="CNNInternational.us" tvg-logo="https://i.imgur.com/dfxefQw.png" group-title="English News", 283 - CNN International
+#EXTINF:-1 tvg-id="CNNInternational.us" tvg-logo="https://i.imgur.com/dfxefQw.png" group-title="English News", 274 - CNN International
 https://sxcce.dpdns.org/live/32221.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" group-title="English News", 284 - Al Jazeera
+#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" group-title="English News", 275 - Al Jazeera
 https://sxcce.dpdns.org/live/31812.m3u8
-#EXTINF:-1 tvg-id="France24.fr" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" group-title="English News", 285 - France 24
+#EXTINF:-1 tvg-id="France24.fr" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" group-title="English News", 276 - France 24
 https://sxcce.dpdns.org/live/29120.m3u8
-#EXTINF:-1 tvg-id="AajTak.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png" group-title="Hindi News", 286 - Aaj Tak HD (1080p)
+#EXTINF:-1 tvg-id="AajTak.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png" group-title="Hindi News", 277 - Aaj Tak HD (1080p)
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
-#EXTINF:-1 tvg-id="ABPNews.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540" group-title="Hindi News", 287 - ABP News (1080p)
+#EXTINF:-1 tvg-id="ABPNews.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540" group-title="Hindi News", 278 - ABP News (1080p)
 https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
-#EXTINF:-1 tvg-id="IndiaTV.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV/images/LOGO_HD/image.png" group-title="Hindi News", 288 - India TV (1080p)
+#EXTINF:-1 tvg-id="IndiaTV.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV/images/LOGO_HD/image.png" group-title="Hindi News", 279 - India TV (1080p)
 https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8
-#EXTINF:-1 tvg-id="News18India.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png" group-title="Hindi News", 289 - News18 India (1080p)
+#EXTINF:-1 tvg-id="News18India.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png" group-title="Hindi News", 280 - News18 India (1080p)
 https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="ZeeNews.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540" group-title="Hindi News", 290 - Zee News (1080p)
+#EXTINF:-1 tvg-id="ZeeNews.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540" group-title="Hindi News", 281 - Zee News (1080p)
 https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
-#EXTINF:-1 tvg-id="NDTVIndia.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png" group-title="Hindi News", 291 - NDTV India (1080p)
+#EXTINF:-1 tvg-id="NDTVIndia.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png" group-title="Hindi News", 282 - NDTV India (1080p)
 https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
-#EXTINF:-1 tvg-id="RepublicBharat.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540" group-title="Hindi News", 292 - Republic Bharat (576p)
+#EXTINF:-1 tvg-id="RepublicBharat.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540" group-title="Hindi News", 283 - Republic Bharat (576p)
 https://cdn.pishow.tv/ott/live/1053/master.m3u8
-#EXTINF:-1 tvg-id="TV9Bharatvarsh.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH/images/LOGO_HD/image.png" group-title="Hindi News", 293 - TV9 Bharatvarsh (1080p)
+#EXTINF:-1 tvg-id="TV9Bharatvarsh.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH/images/LOGO_HD/image.png" group-title="Hindi News", 284 - TV9 Bharatvarsh (1080p)
 https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8
-#EXTINF:-1 tvg-id="News24.in" tvg-logo="https://dtil.tmsimg.com/assets/s90009_ld_h15_aa.png?lock=720x540" group-title="News", 294 - News 24
+#EXTINF:-1 tvg-id="News24.in" tvg-logo="https://dtil.tmsimg.com/assets/s90009_ld_h15_aa.png?lock=720x540" group-title="News", 285 - News 24
 https://stream.ottlive.co.in/news24/index.m3u8
-#EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-logo="https://dtil.tmsimg.com/assets/s143090_ld_h15_aa.png?lock=720x540" group-title="News", 295 - Good News Today
+#EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-logo="https://dtil.tmsimg.com/assets/s143090_ld_h15_aa.png?lock=720x540" group-title="News", 286 - Good News Today
 https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8
-#EXTINF:-1 tvg-id="IndiaNews.in" tvg-logo="https://dtil.tmsimg.com/assets/s143190_ld_h15_aa.png?lock=720x540" group-title="News", 296 - India News
+#EXTINF:-1 tvg-id="IndiaNews.in" tvg-logo="https://dtil.tmsimg.com/assets/s143190_ld_h15_aa.png?lock=720x540" group-title="News", 287 - India News
 https://fta.ektv.in/live/297/master.m3u8
-#EXTINF:-1 tvg-id="NewsNation.us" tvg-logo="https://thehill.com/wp-content/uploads/sites/2/2025/08/NN-Stacked-Logo_Blue_1400x787.png" group-title="News", 297 - NewsNation
+#EXTINF:-1 tvg-id="NewsNation.us" tvg-logo="https://thehill.com/wp-content/uploads/sites/2/2025/08/NN-Stacked-Logo_Blue_1400x787.png" group-title="News", 288 - NewsNation
 https://cc-52950m0v2qv0p.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-52950m0v2qv0p/nntv/national/index.m3u8
-#EXTINF:-1 tvg-id="TimesNowNavbharat.in" tvg-logo="https://dtil.tmsimg.com/assets/s144007_ld_h15_aa.png?lock=720x540" group-title="News", 298 - Times Now Navbharat
+#EXTINF:-1 tvg-id="TimesNowNavbharat.in" tvg-logo="https://dtil.tmsimg.com/assets/s144007_ld_h15_aa.png?lock=720x540" group-title="News", 289 - Times Now Navbharat
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8
-#EXTINF:-1 tvg-id="TimesNow.in" tvg-logo="https://dtil.tmsimg.com/assets/s144006_ld_h15_aa.png?lock=720x540" group-title="News", 299 - Times Now
+#EXTINF:-1 tvg-id="TimesNow.in" tvg-logo="https://dtil.tmsimg.com/assets/s144006_ld_h15_aa.png?lock=720x540" group-title="News", 290 - Times Now
 https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8
-#EXTINF:-1 tvg-id="WION.in" tvg-logo="https://dtil.tmsimg.com/assets/s144087_ld_h15_aa.png?lock=720x540" group-title="News", 300 - WION
+#EXTINF:-1 tvg-id="WION.in" tvg-logo="https://dtil.tmsimg.com/assets/s144087_ld_h15_aa.png?lock=720x540" group-title="News", 291 - WION
 https://sxcce.dpdns.org/live/33652.m3u8
-#EXTINF:-1 tvg-id="IndiaToday.in" tvg-logo="https://dtil.tmsimg.com/assets/s143197_ld_h15_aa.png?lock=720x540" group-title="News", 301 - India Today
+#EXTINF:-1 tvg-id="IndiaToday.in" tvg-logo="https://dtil.tmsimg.com/assets/s143197_ld_h15_aa.png?lock=720x540" group-title="News", 292 - India Today
 https://sxcce.dpdns.org/live/99935.m3u8
+#EXTINF:-1 tvg-id="Travelxp.in" tvg-logo="https://i.imgur.com/HUWEnc5.png" group-title="Travel", 293 - Travelxp (4K)
+https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
+#EXTINF:-1 tvg-id="Travelxp.in" tvg-logo="https://i.imgur.com/HUWEnc5.png" group-title="Travel", 294 - Travelxp (1080p)
+https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="INTRAVEL.nl" tvg-logo="https://cdn.uc.assets.prezly.com/394f887e-bb39-4228-b126-93914e375b13/-/preview/2000x2000/-/resize/1600/INTRAVEL_PortraitColor.png" group-title="Travel", 295 - INTRAVEL
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ChinaTravel.cn" tvg-logo="https://i.imgur.com/vSgY3CD.png" group-title="Travel", 296 - China Travel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+#EXTINF:-1 tvg-id="M3UWorld4K.bd" tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="Travel", 297 - M3U World 4K (4K)
+https://m3uworld4k.paid4k.workers.dev/index.m3u8
+#EXTINF:-1 tvg-id="OutdoorChannel.us" tvg-logo="https://i.imgur.com/Kh4MWaY.png" group-title="Travel", 298 - Outdoor Channel
+https://sxcce.dpdns.org/live/31871.m3u8
+#EXTINF:-1 tvg-id="TravelChannel.cz" tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/e/e4/Travel_Channel_International%282017%29.svg/revision/latest?cb=20250820081027" group-title="Travel", 299 - Travel Channel
+https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
+#EXTINF:-1 tvg-id="GoTraveler.us" tvg-logo="https://i.imgur.com/IaRcN1G.png" group-title="Travel", 300 - GoTraveler
+https://sxcce.dpdns.org/live/1338194.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/960px-PBS_Kids_logo_%282022%29.svg.png" group-title="Travel", 301 - NHK World-Japan
+https://cdn.pishow.tv/ott/live/455/master.m3u8
